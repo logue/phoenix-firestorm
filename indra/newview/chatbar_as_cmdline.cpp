@@ -317,6 +317,7 @@ public:
                             else
                             {
                                 FSCommon::report_cmdline_result("Ztake has taken all selected objects. Say \"ztake off\" to deactivate ztake or select more objects to continue.");
+                                mState = ZTS_SELECTION;
                             }
                         }
                         else
@@ -342,6 +343,7 @@ public:
                     else
                     {
                         FSCommon::report_cmdline_result(llformat("Ztake: no objects to take."));
+                        mState = ZTS_SELECTION;
                     }
                 }
                 break;
@@ -1000,13 +1002,19 @@ bool cmd_line_chat(std::string_view revised_text, EChatType type, bool from_gest
                     {
                         AOSet* tmp;
                         tmp = AOEngine::instance().getSetByName(AOEngine::instance().getCurrentSetName());
+                        if (!tmp)
+                        {
+                            // No AO set loaded or selected yet
+                            return false;
+                        }
+
                         if (i >> status)
                         {
-                            if (status == "off")
+                            if (status == "on")
                             {
                                 AOEngine::instance().setOverrideSits(tmp, true);
                             }
-                            else if (status == "on")
+                            else if (status == "off")
                             {
                                 AOEngine::instance().setOverrideSits(tmp, false);
                             }

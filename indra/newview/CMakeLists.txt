@@ -121,6 +121,7 @@ set(viewer_SOURCE_FILES
     fsexportperms.cpp
     fsfloateraddtocontactset.cpp
     fsfavoritegroups.cpp
+    fspinnedfriends.cpp
     fsinventorycustomtabs.cpp
     fsfloaterassetblacklist.cpp
     fsfloateravataralign.cpp
@@ -178,6 +179,7 @@ set(viewer_SOURCE_FILES
     fspanelradar.cpp
     fsparticipantlist.cpp
     fspose.cpp
+    fsposehistory.cpp
     fsposeranimator.cpp
     fsposestate.cpp
     fsposingmotion.cpp
@@ -1000,6 +1002,7 @@ set(viewer_HEADER_FILES
     fsexportperms.h
     fsfloateraddtocontactset.h
     fsfavoritegroups.h
+    fspinnedfriends.h
     fsinventorycustomtabs.h
     fsfloaterassetblacklist.h
     fsfloateravatarrendersettings.h
@@ -1059,6 +1062,7 @@ set(viewer_HEADER_FILES
     fspanelradar.h
     fsparticipantlist.h
     fspose.h
+    fsposehistory.h
     fsposeranimator.h
 	fsposestate.h
     fsposingmotion.h
@@ -2338,7 +2342,7 @@ list(APPEND viewer_SOURCE_FILES ${viewer_PY_SCRIPTS})
 # </FS:Ansariel>
 
 # <FS:AR> Add Poser Presets
-file(GLOB viewer_POSER_PRESET_FILES poses/hand_presets/*.xml)
+file(GLOB viewer_POSER_PRESET_FILES app_settings/poses/hand_presets/*.xml app_settings/poses/face_presets/*.xml)
 source_group("Poser Presets" FILES ${viewer_POSER_PRESET_FILES})
 set_source_files_properties(${viewer_POSER_PRESET_FILES}
                             PROPERTIES HEADER_FILE_ONLY TRUE)

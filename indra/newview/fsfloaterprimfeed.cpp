@@ -81,6 +81,8 @@ FSPrimfeedPhotoPanel::FSPrimfeedPhotoPanel()
 
 FSPrimfeedPhotoPanel::~FSPrimfeedPhotoPanel()
 {
+    FSPrimfeedAuth::sPrimfeedAuthPump->stopListening("FSPrimfeedPhotoPanel");
+
     if (mPreviewHandle.get())
     {
         mPreviewHandle.get()->die();
@@ -552,8 +554,12 @@ LLButton* FSPrimfeedPhotoPanel::getRefreshBtn()
 
 void FSPrimfeedPhotoPanel::onOpen(const LLSD& key)
 {
-    // Reauthorise if necessary.
-    FSPrimfeedAuth::initiateAuthRequest();
+    // Only reauthorise if the user had previously connected an account.
+    // Otherwise we are sending user info to primfeed without consent.
+    if (FSPrimfeedAuth::isAuthorized())
+    {
+        FSPrimfeedAuth::initiateAuthRequest();
+    }
     onPrimfeedConnectStateChange(LLSD());
 }
 
@@ -700,8 +706,13 @@ void FSPrimfeedAccountPanel::primfeedAuthResponse(bool success, const LLSD& resp
     if (!success)
     {
         LL_WARNS("Primfeed") << "Primfeed authentication failed." << LL_ENDL;
-        LLWeb::loadURLExternal("https://www.primfeed.com/login");
+        // Only offer the login page when the resident asked to connect
+        if (mConnectRequested)
+        {
+            LLWeb::loadURLExternal("https://www.primfeed.com/login");
+        }
     }
+    mConnectRequested = false;
     onPrimfeedConnectStateChange(response);
 }
 
@@ -789,6 +800,7 @@ void FSPrimfeedAccountPanel::showConnectedLayout()
 
 void FSPrimfeedAccountPanel::onConnect()
 {
+    mConnectRequested = true;
     FSPrimfeedAuth::initiateAuthRequest();
     onPrimfeedConnectStateChange(LLSD());
 }

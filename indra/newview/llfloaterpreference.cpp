@@ -3940,6 +3940,7 @@ public:
     LLPanelPreferencePrivacy()
     {
         mAccountIndependentSettings.push_back("AutoDisengageMic");
+        mAccountIndependentSettings.push_back("ChatServiceEnabled"); // <FS:Beq/> Let Cancel restore this setting before login.
 
         mAutoresponseItem = gSavedPerAccountSettings.getString("FSAutoresponseItemUUID");
     }
@@ -5946,7 +5947,12 @@ void FSPanelPreferenceBackup:: doRestoreSettings(const LLSD& notification, const
 
         // start clean
         LL_INFOS("SettingsBackup") << "clearing global settings" << LL_ENDL;
+        // <FS:Trish> FIRE-37174: Keep the first run flags false. Resetting them to true would make the next startup act like a fresh install.
         gSavedSettings.resetToDefaults();
+        gSavedSettings.setBOOL("FirstRunThisInstall", false);
+        gSavedSettings.setBOOL("FirstLoginThisInstall", false);
+        gSavedSettings.setBOOL("ResetUIScaleOnFirstRun", false);
+        // </FS:Trish>
         LLFeatureManager::getInstance()->applyRecommendedSettings();  
 
         // run restore on global controls
