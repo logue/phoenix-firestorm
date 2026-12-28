@@ -19,7 +19,7 @@
 		テクスチャを選択します。
 	</floater.string>
 	<floater.string name="tooltip_copy_to_clipboard">
-		クリップボードからコピーします。
+		クリップボードにコピーします。
 	</floater.string>
 	<floater.string name="tooltip_paste_from_clipboard">
 		クリップボードからペーストします。

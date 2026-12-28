@@ -72,7 +72,7 @@
 		時刻フォーマット：
 	</text>
 	<combo_box tool_tip="この設定は近くのチャット、ポーザー、会話ログ、ＩＭ、「オブジェクトの調査」、土地情報、リージョン再起動のスケジュール、通知、自然環境の設定、グループ通知、ランドマーク、テレポート履歴およびグループからの通知を制御します。" name="time_format_combobox">
-		<combo_box.item label="午前1：00" name="12H"/>
+		<combo_box.item label="午後1：00" name="12H"/>
 		<combo_box.item label="13：00" name="24H"/>
 	</combo_box>
 	<text name="time_format_textbox2">

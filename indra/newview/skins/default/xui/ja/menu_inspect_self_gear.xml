@@ -11,8 +11,8 @@
 			<menu_item_call label="靴下" name="Socks"/>
 			<menu_item_call label="ジャケット" name="Jacket"/>
 			<menu_item_call label="手袋" name="Gloves"/>
-			<menu_item_call label="下着（上半身）" name="Self Underpants"/>
-			<menu_item_call label="下着（下半身）" name="Self Undershirt"/>
+			<menu_item_call label="下着（下半身）" name="Self Underpants"/>
+			<menu_item_call label="下着（上半身）" name="Self Undershirt"/>
 			<menu_item_call label="タトゥ" name="Self Tattoo"/>
 			<menu_item_call label="アルファ" name="Self Alpha"/>
 			<menu_item_call label="すべての衣装" name="All Clothes"/>
