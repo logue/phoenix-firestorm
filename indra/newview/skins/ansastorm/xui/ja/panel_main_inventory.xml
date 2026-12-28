@@ -18,9 +18,9 @@
 			<menu_item_call name="inventory_new_window" label="新しいウィンドウ"/>
 			<menu_item_check label="保護フォルダ" name="Protected Folders"/>
 			<menu_item_check label="インベントリ設定…" name="inv_settings"/>
- 			<menu_item_check label="最新タブを表示" name="show_recent_tab"/>
- 			<menu_item_check label="着用中タブを表示" name="show_worn_tab"/>
- 			<menu_item_check label="お気に入りタブを表示" name="show_favorites_tab"/>
+			<menu_item_check label="最新タブを表示" name="show_recent_tab"/>
+			<menu_item_check label="着用中タブを表示" name="show_worn_tab"/>
+			<menu_item_check label="お気に入りタブを表示" name="show_favorites_tab"/>
 			<!-- <FS:TP> [FIRE-34881] Show/hide Library root, matching default skin's gear menu -->
 			<menu_item_check label="ライブラリを表示" name="show_library"/>
 			<!-- </FS:TP> -->
