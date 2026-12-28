@@ -12,7 +12,6 @@
 		</pie_menu>
 		<pie_menu label="名前をつけて保存　＞" name="ExportMenu">
 			<pie_slice label="バックアップ" name="Backup"/>
-			<pie_slice label="Collada" name="Collada"/>
 		</pie_menu>
 		<pie_menu label="インベントリ　＞" name="Inventory">
 			<pie_slice label="お気に入りに追加" name="Add to favorites"/>

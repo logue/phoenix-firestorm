@@ -1376,7 +1376,6 @@ L$が不足しているので、このグループに参加することができ
 		「[LIST_NAME]」は[MAP_SIZE]箇所のエントリがあります。
 
 このリストを削除してもよろしいですか？
-		<tag>confirm</tag>
 		<form name="form">
 			<button text="削除する" name="DeleteList"/>
 			<button text="キャンセル" name="Cancel"/>
@@ -4360,9 +4359,6 @@ https://wiki.firestormviewer.org/fs_voice
 		このアニメーショングループに新しい名前を指定してください：
 （名前には、「:」または「|」を除く任意のアスキー文字を含めることができます。）
 		<form name="form">
-			<input name="message">
-[AO_GROUP_NAME]
-			</input>
 			<button text="ＯＫ" name="OK"/>
 			<button text="キャンセル" name="Cancel"/>
 		</form>
@@ -5549,7 +5545,6 @@ http://opensimulator.org/wiki/inventory を使用して問題を修正できま�
 	<notification name="AddToMediaList">
 		[LIST]に追加するドメイン名を入力してください：
 		<form name="form">
-			<input name="url"/>
 			<button text="追加" name="Add"/>
 			<button text="キャンセル" name="Cancel"/>
 		</form>
@@ -5576,7 +5571,6 @@ http://opensimulator.org/wiki/inventory を使用して問題を修正できま�
 	<notification name="ExodusFlickrVerificationPrompt">
 		Webブラウザで[APP_NAME]がFlickrアカウントに投稿することを許可し、以下のWebサイトから提供されたコードを入力してください：
 		<form name="form">
-			<input name="oauth_verifier"/>
 			<button text="ＯＫ" name="OK"/>
 			<button text="キャンセル" name="Cancel"/>
 		</form>
@@ -5595,7 +5589,6 @@ http://opensimulator.org/wiki/inventory を使用して問題を修正できま�
 	<notification name="RegionTrackerAdd">
 		リージョン「[REGION]」にどのラベルを使用しますか?
 		<form name="form">
-			<input name="label">[LABEL]</input>
 			<button text="ＯＫ" name="OK"/>
 			<button text="キャンセル" name="Cancel"/>
 		</form>
@@ -5603,9 +5596,6 @@ http://opensimulator.org/wiki/inventory を使用して問題を修正できま�
 	<notification name="SnoozeDuration">
 		グループチャットをスヌーズする時間（秒）：
 		<form name="form">
-			<input name="duration">
-				[DURATION]
-			</input>
 			<button text="ＯＫ" name="OK"/>
 			<button text="キャンセル" name="Cancel"/>
 		</form>
@@ -5752,7 +5742,6 @@ Firestorm Viewer、Phoenix Firestorm Viewer Project Inc.、またはそのチー
 	<notification label="サブフォルダの作成" name="CreateSubfolder">
 		新しいフォルダ名：
 		<form name="form">
-			<input name="message">[DESC]</input>
 			<button text="ＯＫ" name="OK"/>
 			<button text="キャンセル" name="Cancel"/>
 		</form>
@@ -6083,9 +6072,6 @@ https://wiki.firestormviewer.org/fs_media#one_or_more_viewer_processes_are_curre
 	<notification name="FSWearableFavoritesRenameFolder">
 新しいお気に入りの着用物のフォルダ名を入力してください。[FOLDER_NAME]：
 		<form name="form">
-			<input name="message">
-[FOLDER_NAME]
-			</input>
 			<button text="ＯＫ" name="OK"/>
 			<button text="キャンセル" name="Cancel"/>
 		</form>

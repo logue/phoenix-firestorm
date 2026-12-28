@@ -272,7 +272,6 @@
 						</scroll_list>
 					</panel>
 					<panel title="モデル" name="avatarSelection_panel">
-						<avatar_list name="avatars_online"/>
 						<scroll_list tool_tip="アニメーション化するアバターまたはアニメッシュを選択します。" name="avatarSelection_scroll">
 							<scroll_list.columns label="ポーズをとる人を選択…" name="name"/>
 							<scroll_list.columns label="ＵＵＩＤ" name="uuid"/>

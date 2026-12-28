@@ -34,12 +34,6 @@
 				<fs_scroll_list.columns label="有効" name="enabled"/>
 				<fs_scroll_list.columns label="ルール" name="needle_name"/>
 				<!-- example entries for UI editing -->
-				<row>
-					<column name="needle_name">ルールの例１</column>
-				</row>
-				<row>
-					<column name="needle_name">ルールの例２</column>
-				</row>
 			</fs_scroll_list>
 			<button label="追加" name="add_needle"/>
 			<button label="削除" name="remove_needle"/>
@@ -51,14 +45,6 @@
 				<fs_scroll_list.columns label="時刻（ＳＬＴ）" name="timestamp"/>
 				<fs_scroll_list.columns label="ルール" name="log_entry"/>
 				<!-- example entries for UI editing -->
-				<row>
-					<column tool_tip="2015年11月24日　00：01：02" name="timestamp">00:01:02</column>
-					<column name="log_entry">ルールの例１</column>
-				</row>
-				<row>
-					<column tool_tip="2015年11月24日　00：01：02" name="timestamp">01:02:03</column>
-					<column name="log_entry">ルールの例２</column>
-				</row>
 			</fs_scroll_list>
 		</layout_panel>
 		<layout_panel name="inport_export_layout">

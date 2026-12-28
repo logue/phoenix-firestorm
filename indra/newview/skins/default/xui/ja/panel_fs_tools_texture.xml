@@ -110,7 +110,6 @@
 						<text name="pbr_transforms_base_color_rotation_label">
 							回転
 						</text>
-						<spinner name="gltfTextureRotation_Base"/>
 					</panel>
 					<!-- pbr_transforms_base_color_rotation -->
 				</panel>
@@ -140,7 +139,6 @@
 						<text name="labelGltfTextureOffsetV_Normal">
 							Ｖ
 						</text>
-						<spinner name="gltfTextureOffsetV_Normal"/>
 					</panel>
 					<!-- pbr_transforms_normal_offset -->
 					<panel name="pbr_transforms_normal_rotation">

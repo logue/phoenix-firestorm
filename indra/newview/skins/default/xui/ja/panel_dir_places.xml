@@ -23,7 +23,6 @@
 		<combo_item label="公園と自然" name="Parks&amp;Nature"/>
 		<combo_item label="住居用" name="Residential"/>
 		<combo_item label="ショッピング" name="Shopping"/>
-		<combo_item label="Adult" name="Adult"/>
 		<combo_item label="その他" name="Other"/>
 	</combo_box>
 	<scroll_list name="results">

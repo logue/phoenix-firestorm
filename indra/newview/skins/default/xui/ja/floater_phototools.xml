@@ -91,8 +91,6 @@
 				<text tool_tip="更新時に反射プローブが「見る」距離を制御し、反射の詳細とパフォーマンスに影響します。値が高いほど、表示距離が長くなり、詳細が増え、計算コストが高くなります。" name="T_Reflection_Distance">
 					反射距離
 				</text>
-				<slider_bar name="SB_Reflection_Distance"/>
-				<spinner name="S_Reflection_Distance"/>
 				<button label="Ｄ" tool_tip="デフォルト値に戻します。" name="Reset_Reflection_Distance"/>
 			</panel>
 		</panel>
@@ -511,7 +509,6 @@
 							<text tool_tip="ＲＬで言う「ズーム」をするのがこの機能です。これを使うとビューアの画角（ＦｏＶ）が変わります。「Ctrl + 0」または「Ctrl + 8」を押しても同様の動きをします。※注意！　フライカム（3D Space Navigator）を有効にしているとこの機能は使えません。" name="T_Zoom2">
 								視野角
 							</text>
-							<slider name="SB_Zoom2"/>
 							<!--spinner name="S_Zoom2" top_delta="-3" label_width="0" left_delta="120" decimal_digits="3" follows="top|right" max_val="3.06" min_val="0.08" width="53" increment="0.001"/-->
 							<button label="Ｄ" tool_tip="デフォルト値に戻します。" name="Reset_Zoom2"/>
 							<text tool_tip="カメラがズームイン／ズームアウトするスピードを調整します。値が大きいほどゆっくりと、スムーズにズームします。" name="T_Zoom_Speed2">

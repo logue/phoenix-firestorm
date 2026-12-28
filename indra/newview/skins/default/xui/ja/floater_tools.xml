@@ -64,7 +64,6 @@
 		<radio_item label="旋回（Ctrl）" name="radio orbit"/>
 		<radio_item label="水平・垂直移動 (Ctrl＋Shift)" name="radio pan"/>
 	</radio_group>
-	<slider_bar name="slider zoom"/>
 	<radio_group name="move_radio_group">
 		<radio_item label="移動" name="radio move"/>
 		<radio_item label="持ち上げる（Ctrl）" name="radio lift"/>
@@ -215,9 +214,6 @@
 			</text>
 			<text name="Last Owner:">
 				最後の所有者：
-			</text>
-			<text name="Last Owner Name">
-				secondlife:///app/agent/00000000-0000-0000-0000-000000000000/inspect TestString PleaseIgnore (please.ignore)
 			</text>
 			<text name="Group:">
 				グループ：

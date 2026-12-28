@@ -24,7 +24,6 @@
 	<combo_box name="maturity_desired_combobox">
 		<combo_box.item label="GeneralとModerate、Adult" name="Desired_Adult"/>
 		<combo_box.item label="GeneralとModerate" name="Desired_Mature"/>
-		<combo_box.item label="General" name="Desired_PG"/>
 	</combo_box>
 	<check_box label="ＩＭＥ入力のテキストを表示" tool_tip="日本語、中国語などの特定の言語にのみ必要なＩＭＥ（国際入力方式エディタ）を使用します。" name="use_ime"/>
 	<!--start location-->

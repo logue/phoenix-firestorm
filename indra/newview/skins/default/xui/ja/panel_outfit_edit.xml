@@ -35,7 +35,6 @@ It is calculated as border_size + 2*UIResizeBarOverlap
 			<layout_stack name="filter_panels">
 				<layout_panel name="add_button_and_combobox">
 					<!-- List containing items from the COF and Base outfit -->
-					<panel name="cof_wearables_list"/>
 					<button label="更に追加…" tool_tip="開く／閉じる" name="show_add_wearables_btn"/>
 				</layout_panel>
 				<layout_panel name="filter_panel">

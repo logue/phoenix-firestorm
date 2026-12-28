@@ -41,11 +41,9 @@
 					<text name="haze_horizon_label">
 						水平線の靄：
 					</text>
-					<slider name="haze_horizon"/>
 					<text name="haze_density_label">
 						靄の濃度：
 					</text>
-					<slider name="haze_density"/>
 					<text name="cloud_coverage_label">
 						雲の量：
 					</text>

@@ -510,7 +510,6 @@ https://secondlife.com/viewer-access-faq
 	<string name="TooltipFlagScript">スクリプト</string>
 	<string name="TooltipFlagPhysics">物理効果</string>
 	<string name="TooltipFlagTouch">触る</string>
-	<string name="TooltipFlagL$">L$</string>
 	<string name="TooltipFlagDropInventory">インベントリを下ろす</string>
 	<string name="TooltipFlagPhantom">ファントム</string>
 	<string name="TooltipFlagTemporary">一時的</string>
@@ -2045,9 +2044,6 @@ https://support.secondlife.com よりSecond Lifeのサポートまでお問い�
 		全員
 	</string>
 	<!-- Virtual Firestorm system folders -->
-	<string name="InvFolder #Firestorm">#Firestorm</string>
-	<string name="InvFolder #Phoenix">#Phoenix</string>
-	<string name="InvFolder #RLV">#RLV</string>
 	<string name="InvFolder My Suitcase">
 		スーツケース
 	</string>
@@ -2090,12 +2086,6 @@ https://support.secondlife.com よりSecond Lifeのサポートまでお問い�
 		ライト
 	</string>
 	<!-- keyboard -->
-	<string name="KBShift">
-		Shift
-	</string>
-	<string name="KBCtrl">
-		Ctrl
-	</string>
 	<!-- Avatar Skeleton -->
 	<string name="Chest">
 		胸部
@@ -3013,19 +3003,7 @@ https://support.secondlife.com よりSecond Lifeのサポートまでお問い�
 	<string name="EditLandmarkNavBarMenu">
 		ランドマークを編集…
 	</string>
-	<string name="accel-mac-control">
-		⌃
-	</string>
 	<!-- menu accelerators -->
-	<string name="accel-mac-command">
-		⌘
-	</string>
-	<string name="accel-mac-option">
-		⌥
-	</string>
-	<string name="accel-mac-shift">
-		⇧
-	</string>
 	<string name="accel-win-control">
 		Ctrl＋
 	</string>
@@ -3190,9 +3168,6 @@ https://support.secondlife.com よりSecond Lifeのサポートまでお問い�
 	</string>
 	<string name=".">
 		。
-	</string>
-	<string name="'">
-		'
 	</string>
 	<string name="---">
 		─
@@ -5506,9 +5481,6 @@ www.secondlife.com から最新バージョンをダウンロードしてくだ�
 		プレミアム・プラス
 	</string>
 	<!-- No need to translate -->
-	<string name="InternalMembership">
-		Internal
-	</string>
 	<string name="MembershipUpgradeText">
 		メンバーシッププランの変更…
 	</string>
@@ -5657,9 +5629,6 @@ www.secondlife.com から最新バージョンをダウンロードしてくだ�
 	</string>
 	<string name="Command_Environments_Label">
 		自然環境の設定
-	</string>
-	<string name="Command_Flickr_Label">
-		Flickr
 	</string>
 	<string name="Command_Gestures_Label">
 		ジェスチャー
@@ -6598,9 +6567,6 @@ Rez時間：[OBJECT_REZ_TIME]
 
 	<string name="font_unknown">不明なフォント</string>
 	<string name="mode_unknown">不明なモード</string>
-	<string name="mode_settings_firestorm.xml">[APP_NAME]</string>
-	<string name="mode_settings_phoenix.xml">Phoenix</string>
-	<string name="mode_settings_v3.xml">[VIEWER_GENERATION]</string>
 	<string name="mode_settings_hybrid.xml">ハイブリッド</string>
 	<string name="mode_settings_text.xml">テキスト</string>
 

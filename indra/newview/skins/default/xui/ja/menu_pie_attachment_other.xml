@@ -35,7 +35,6 @@
 			</pie_menu>
 			<pie_menu label="名前をつけて保存　＞" name="ExportMenu">
 				<pie_slice label="バックアップ" name="Backup"/>
-				<pie_slice label="Collada" name="Collada"/>
 				<pie_slice label="ＸＭＬとしてダンプ" name="Dump XML"/>
 			</pie_menu>
 			<pie_menu label="描画　＞" name="RenderMenu">

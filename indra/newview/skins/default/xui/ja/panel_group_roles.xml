@@ -91,7 +91,6 @@ Ctrlキーを押しながら、メンバー名をクリックすることで複�
 		<text name="description_label">
 			説明
 		</text>
-		<text_editor name="role_description"/>
 		<panel name="group_roles_layout_panel">
 			<text name="assigned_members_label">
 				割り当てられたメンバー

@@ -19,9 +19,6 @@
 		<text name="select_language_label_2">
 			二次言語：
 		</text>
-		<combo_box name="language_select_combo_2">
-			<combo_box.item label="en" name="item1" />
-		</combo_box>
 		<button label="表示" tool_tip="選択したＸＭＬファイルで定義されたＸＵＩフロータを表示します。" name="display_floater_2"/>
 		<button label="非表示" tool_tip="現在表示されているフローターが存在する場合は、それを閉じます。" name="close_displayed_floater_2"/>
 		<button label="スキーマをエクスポート" name="export_schema"/>
@@ -55,7 +52,6 @@
 	<scroll_container name="overlap_scroll">
 		<panel name="overlap_dummy_panel">
 			<overlap_panel label="重なりパネル" tool_tip="このパネルには、現在選択している要素と、それに重なるすべての要素が水平線で区切られて表示されます。" name="overlap_panel"/>
-			<overlap_panel label="オーバーラップパネル" tool_tip="このパネルには、現在選択されている要素と、それに重なっているすべての要素が水平線で区切られて表示されます。" ame="overlap_panel"/>
 			<text name="overlap_panel_label">
 				重なる要素：
 			</text>
