@@ -42,7 +42,7 @@
 								<combo_box.item label="シャウト" name="chat_type_shout"/>
 							</combo_box>
 							<!-- pad_bottom used to move the button text away so it's invisible under the combo box -->
-							<button label="Say" tool_tip="ささやき＝10ｍ、通常＝20ｍ、シャウト＝100ｍ" name="send_chat"/>
+							<button label="通常" tool_tip="ささやき＝10ｍ、通常＝20ｍ、シャウト＝100ｍ" name="send_chat"/>
 							<!-- Makeshift split button since LLSplitButton is broken -->
 						</layout_panel>
 					</layout_stack>

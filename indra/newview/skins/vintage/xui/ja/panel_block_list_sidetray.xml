@@ -15,7 +15,7 @@
 		<layout_panel name="block_list_blocklaypanels">
 			<layout_stack name="block_list_blocklaystack">
 				<layout_panel name="block_panels_btnsort">
-					<menu_button name="view_btn" tool_tip="並べ替えのオプション"/>
+					<menu_button label="並べ替え…" name="view_btn" tool_tip="並べ替えのオプション"/>
 				</layout_panel>
 				<layout_panel name="block_panels_btnpersonobject">
 					<menu_button label="ブロックリスト追加…" name="plus_btn" tool_tip="ブロックしたい住人またはオブジェクトを選択します。"/>

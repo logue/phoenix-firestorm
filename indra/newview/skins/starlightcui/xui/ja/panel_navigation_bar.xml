@@ -16,7 +16,7 @@
 					</location_input>
 				</layout_panel>
 				<layout_panel name="search_bar_visibility_panel">
-					<search_combo_box name="search_combo_box" tool_tip="検索">
+					<search_combo_box label="検索" name="search_combo_box" tool_tip="検索">
 						<combo_editor label="メタバースを検索" name="search_combo_editor"/>
 					</search_combo_box>
 				</layout_panel>

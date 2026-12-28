@@ -5,7 +5,7 @@
 		<texture_picker label="下半身の生地" name="Lower Fabric" tool_tip="クリックで画像を選択します。"/>
 		<color_swatch label="色／明暗" name="Color/Tint" tool_tip="クリックでカラーピッカーを開きます。"/>
 	</panel>
-	<panel name="jacket_main_tab_holder">
+	<panel title="ジャケット" name="jacket_main_tab_holder">
 		<accordion name="jacket_main_accordion">
 			<accordion_tab name="jacket_main_tab" title="ジャケット"/>
 		</accordion>

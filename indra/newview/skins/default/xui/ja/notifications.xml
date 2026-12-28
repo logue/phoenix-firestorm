@@ -1424,7 +1424,7 @@ https://wiki.secondlife.com/wiki/Adding_Spelling_Dictionaries
 		</form>
 	</notification>
 	<notification label="フィルタタブの名前変更" name="FSInventoryCustomTabRename">
-		新しいタブ名
+		新しいタブ名：
 		<form name="form">
 			<button text="ＯＫ" name="OK"/>
 			<button text="キャンセル" name="Cancel"/>
@@ -1433,16 +1433,6 @@ https://wiki.secondlife.com/wiki/Adding_Spelling_Dictionaries
 	<notification label="フィルタタブを閉じる" name="FSInventoryCustomTabClose">
 		「[NAME]」フィルタタブを閉じてもよろしいですか？保存されているフィルタは削除されます。
 		<usetemplate notext="キャンセル" yestext="はい。閉じます" ignoretext="カスタムインベントリフィルタタブを閉じる前に確認してください。" name="okcancelignore"/>
-	</notification>
-	<notification label="フィルタータブの名前変更" name="FSInventoryCustomTabRename">
-		新しいタブ名：
-		<form name="form">
-			<input name="new_name">
-				[NAME]
-			</input>
-			<button text="ＯＫ" name="OK"/>
-			<button text="キャンセル" name="Cancel"/>
-		</form>
 	</notification>
 	<notification label="ジェスチャーの名前変更" name="RenameGesture">
 		新しいジェスチャー名：
@@ -2226,7 +2216,7 @@ https://community.secondlife.com/knowledgebase/%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83
 		<usetemplate canceltext="キャンセル" notext="すべての不動産" yestext="この不動産" name="yesnocancelbuttons"/>
 	</notification>
 	<notification label="不動産を選択" name="EstateBannedAgentAdd">
-		この不動産限定でアクセスを拒否しますか？それとも、[ALL_ESTATE]へのアクセスを拒否しますか？
+		この不動産限定でアクセスを拒否しますか？それとも、[ALL_ESTATES]へのアクセスを拒否しますか？
 		<usetemplate canceltext="キャンセル" notext="すべての不動産" yestext="この不動産" name="yesnocancelbuttons"/>
 	</notification>
 	<notification label="不動産を選択" name="EstateBannedAgentRemove">
@@ -2749,8 +2739,8 @@ https://community.secondlife.com/knowledgebase/%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83
 再生してもよろしいですか？
 		<form name="form">
 			<ignore text="この土地では常にこのオプションを選択する。" name="ignore"/>
-			<button text="再生する" name="Yes" ignore="Play Media"/>
-			<button text="再生しない" name="No" ignore="Ignore Media"/>
+			<button text="再生する" name="Yes" ignore="メディアを再生する"/>
+			<button text="再生しない" name="No" ignore="メディアを無視する"/>
 		</form>
 	</notification>
 	<notification name="ConfirmDeleteProtectedCategory">
@@ -2786,11 +2776,11 @@ https://community.secondlife.com/knowledgebase/%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83
 	</notification>
 	<notification name="ConfirmClearInventoryCache">
 		インベントリのキャッシュをクリアしてもよろしいですか？
-		<usetemplate notext="Cancel" yestext="ＯＫ" name="okcancelbuttons"/>
+		<usetemplate notext="キャンセル" yestext="ＯＫ" name="okcancelbuttons"/>
 	</notification>
 	<notification name="ConfirmClearWebBrowserCache">
 		Webブラウザのキャッシュをクリアしてもよろしいですか？（再起動が必要です）
-		<usetemplate notext="Cancel" yestext="ＯＫ" name="okcancelbuttons"/>
+		<usetemplate notext="キャンセル" yestext="ＯＫ" name="okcancelbuttons"/>
 	</notification>
 	<notification name="ConfirmClearCookies">
 		本当にクッキーをクリアしますか？
@@ -3513,7 +3503,7 @@ Webページにリンクすると、他人がこの場所に簡単にアクセ�
 		</form>
 	</notification>
 	<notification name="RegionRestartMinutes">
-		このリージョン「[NAME]」は、[SECONDS]分後に再起動されます。
+		このリージョン「[NAME]」は、[MINUTES]分後に再起動されます。
 シャットダウン時にこのリージョンに留まっていると、ログアウトされます。
 	</notification>
 	<notification name="RegionRestartSeconds">
@@ -4509,7 +4499,6 @@ https://wiki.firestormviewer.org/fs_voice
 割り当てを保存する前に、入力されたリージョン名が確認されます。
 		<form name="form">
 			<button text="ＯＫ" name="OK"/>
-			<button text="ＯＫ" dname="OK"/>
 			<button text="キャンセル" name="Cancel"/>
 		</form>
 	</notification>
@@ -5358,6 +5347,9 @@ http://opensimulator.org/wiki/inventory を使用して問題を修正できま�
 .txtおよびtxt.backupの拡張子が付いたすべてのファイルが[FOLDER]フォルダから削除されます。
 		<usetemplate ignoretext="テキストを削除する前の確認" notext="キャンセル" yestext="ＯＫ" name="okcancelignore"/>
 	</notification>
+	<notification name="ChatServiceHistoryDeleteFailed">
+一部のローカル履歴を安全に削除できませんでした。会話履歴の削除が成功するまで、履歴は非表示のままになります。
+	</notification>
 	<notification name="PreferenceChatPathChanged">
 		ファイルを移動できません。以前のパスに復帰させました。
 		<usetemplate ignoretext="ファイルを移動できないとき" yestext="ＯＫ" name="okignore"/>
@@ -5865,7 +5857,7 @@ Firestorm Viewer、Phoenix Firestorm Viewer Project Inc.、またはそのチー
 	</notification>
 	<notification label="フォルダのグループ解除" name="UngroupFolder">
 		「[FOLDER_NAME]」のグループを解除しますか？
-		<usetemplate notext="Cancel" yestext="Okay" name="okcancelbuttons"/>
+		<usetemplate notext="キャンセル" yestext="ＯＫ" name="okcancelbuttons"/>
 	</notification>
 	<!-- <FS:Zi> detect and strip empty alpha layers from images on upload -->
 	<notification label="空のアルファチャンネルが含まれた画像" name="ImageEmptyAlphaLayer">
@@ -6112,6 +6104,107 @@ https://wiki.firestormviewer.org/fs_media#one_or_more_viewer_processes_are_curre
 
 フォルダ名に「/」または「\」を含めることはできません。
 		<usetemplate yestext="ＯＫ" name="okbutton"/>
+	</notification>
+	<notification name="FSCameraLinkTeleport">
+このカメラの視界は&lt;nolink&gt;[REGION]&lt;/nolink&gt;にあります。テレポートして、到着後に視界を表示しますか？
+		<usetemplate notext="キャンセル" yestext="テレポート" name="okcancelbuttons"/>
+	</notification>
+	<notification name="FSCameraLinkCopied">
+&lt;nolink&gt;[REGION]&lt;/nolink&gt;のカメラリンクをクリップボードにコピーしました。
+	</notification>
+	<notification name="FSCameraLinkInvalid">
+このカメラリンクは無効です。リージョン、位置、注視点、画角のいずれかが欠けているか、範囲外です。
+	</notification>
+	<notification name="FSCameraLinkNoRegion">
+カメラリンクを作成できません。カメラがリージョン内にありません。
+	</notification>
+	<notification name="FSCameraLinkRlvCamera">
+カメラリンクを開けません。RLVaによってカメラが制限されています。
+	</notification>
+	<notification name="FSCameraLinkRlvDistance">
+カメラリンクを開けません。視界がRLVaで許可された距離よりも遠くにあります。
+	</notification>
+	<notification name="FSCameraLinkRlvTeleport">
+カメラリンクを開けません。RLVaによってテレポートが制限されています。
+	</notification>
+	<notification name="FSCameraLinkRlvLocation">
+カメラリンクを作成できません。RLVaによってリージョン名が非表示になっています。
+	</notification>
+	<notification name="FSCameraLinkGaveUp">
+１分以内にリージョンに到着しなかったため、&lt;nolink&gt;[REGION]&lt;/nolink&gt;のカメラの視界の表示を取りやめました。
+	</notification>
+	<notification name="FSCameraLinkTargetGone">
+追従していた対象がなくなったため、カメラを追従開始時の位置に移動しました。
+	</notification>
+	<notification name="FSCameraLinkTargetLost">
+追従していた対象を見失ったため、カメラをその場にとどめました。元に戻すにはEscキーを押してください。
+	</notification>
+	<notification name="FSCameraLinkNoTarget">
+追従する対象がありません。先にオブジェクトまたはアバターをAltキーを押しながらクリックするか、オブジェクトを選択してから、カメラの視界を保存してください。
+	</notification>
+	<notification name="FSCameraLinkTargetTooFar">
+対象がカメラから遠すぎます。先にカメラを対象に近づけてください。
+	</notification>
+	<notification name="FSCameraTourInterfaceHidden">
+カメラツアーの再生中はインターフェイスが非表示になります。Escキーを押すとツアーが停止し、ＵＩが再び表示されます。
+	</notification>
+	<notification name="FSCameraTourNoneInReach">
+ここからはこのツアーを再生できません。各地点に行くにはテレポートが必要か、RLVaで許可されたカメラの距離を超えています。ツアーの開始地点に近づいてください。
+	</notification>
+	<notification name="FSCameraTourCopied">
+カメラツアー「[NAME]」をクリップボードにコピーしました。（地点数：[COUNT]）
+	</notification>
+	<notification name="FSCameraTourPasted">
+クリップボードからカメラツアー「[NAME]」を追加しました。（地点数：[COUNT]）
+	</notification>
+	<notification name="FSCameraLinksCopied">
+カメラリンクをクリップボードにコピーしました。
+	</notification>
+	<notification label="カメラツアー" name="FSCameraTourName">
+カメラツアーの名前：
+		<form name="form">
+			<button text="ＯＫ" name="OK"/>
+			<button text="キャンセル" name="Cancel"/>
+		</form>
+	</notification>
+	<notification label="カメラツアー" name="FSCameraTourStopName">
+ツアーの地点の名前：
+		<form name="form">
+			<button text="ＯＫ" name="OK"/>
+			<button text="キャンセル" name="Cancel"/>
+		</form>
+	</notification>
+	<notification name="FSCameraTourDelete">
+カメラツアー「[NAME]」を削除しますか？ツアー内のブックマークは、ブックマークの一覧に残ります。
+		<usetemplate notext="キャンセル" yestext="削除" name="okcancelbuttons"/>
+	</notification>
+	<notification name="FSCameraBookmarkPasteNone">
+クリップボードに、追加できる有効なカメラリンクがありません。
+	</notification>
+	<notification name="FSCameraBookmarkAlreadySaved">
+そのカメラの視界は、すでにブックマークに保存されています。
+	</notification>
+	<notification name="FSCameraBookmarksPasted">
+クリップボードから追加したカメラブックマーク：[ADDED]、保存済み：[SKIPPED]、無効：[INVALID]
+	</notification>
+	<notification label="カメラブックマーク" name="FSCameraBookmarkName">
+カメラブックマークの名前：
+		<form name="form">
+			<button text="ＯＫ" name="OK"/>
+			<button text="キャンセル" name="Cancel"/>
+		</form>
+	</notification>
+	<notification name="FSCameraBookmarkDelete">
+カメラブックマーク「[NAME]」を削除しますか？
+		<usetemplate notext="キャンセル" yestext="削除" name="okcancelbuttons"/>
+	</notification>
+	<notification name="FSCameraBookmarksDelete">
+選択した[COUNT]件のカメラブックマークを削除しますか？
+		<usetemplate notext="キャンセル" yestext="削除" name="okcancelbuttons"/>
+	</notification>
+	<notification name="FSCameraBookmarkUpdate">
+カメラブックマーク「[NAME]」を現在のカメラの視界に更新しますか？以前の視界は置き換えられます。
+		<usetemplate notext="キャンセル" yestext="置き換え" name="okcancelbuttons"/>
 	</notification>
 <!-- </FS:Amy> Favorite Wearables folders -->
 </notifications>

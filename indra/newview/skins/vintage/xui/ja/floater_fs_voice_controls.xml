@@ -24,4 +24,5 @@
 			</layout_stack>
 		</layout_panel>
 	</layout_stack>
+	<slider tool_tip="ボイス音量" name="volume_slider"/>
 </floater>

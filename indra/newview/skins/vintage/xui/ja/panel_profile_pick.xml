@@ -7,6 +7,7 @@
 	<layout_stack name="main_pick_stack">
 		<!-- main panel -->
 		<layout_panel name="main_pick_lp">
+			<button tool_tip="選択した説明のプレビューを切り替えます。" name="btn_preview"/>
 			<line_editor name="pick_location">
 				読み込んでいます…
 			</line_editor>

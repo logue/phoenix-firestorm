@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <panel label="チャット" name="chat">
-	<tab_container label="Firestorm Prefs" name="tabs">
+	<tab_container label="Firestorm初期設定" name="tabs">
 		<!-- Chat: Visuals -->
 		<panel label="表示" name="ChatVisuals">
 			<text name="console_font_size">
@@ -301,6 +301,8 @@
 				カメラの位置をクリップボードにコピー
 			</text>
 			<text name="FSCmdLinePasteCam_txt">カメラのパラメーターを設定（コマンド 位置|注視点|ロール）</text>
+			<text name="FSCmdLineCamBookmark_txt">カメラブックマーク（cmd add | go）</text>
+			<line_editor tool_tip="cmd add [name]、cmd follow [name]、cmd followturn [name]：現在の視界をブックマークに追加します。cmd go [name]：ブックマークに移動します。cmd print [name]：カメラリンクを近くのチャットに発言します。cmd tour [name]：ツアーを再生します。cmd stop：ツアーを終了します。cmd list：ブックマークの一覧を表示します。" name="FSCmdLineCamBookmark"/>
 			<!-- AOオン／オフ -->
 			<text name="FSCmdLineAO_txt">
 				ＡＯをオン／オフ（使用法：cmd on/off）

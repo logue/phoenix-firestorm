@@ -9,6 +9,7 @@
 		ｍ
 	</text>
 	<slider label="最大パーティクル数：" name="MaxParticleCount"/>
+	<slider label="グローの品質：" name="GlowResolution"/>
 	<text name="GlowResolutionText">低</text>
 	<slider label="ポストプロセスの品質：" name="RenderPostProcess"/>
 	<text name="PostProcessText">

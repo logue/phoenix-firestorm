@@ -18,6 +18,19 @@
 	<string name="header_HEAD">体</string>
 	<string name="header_L_UPPER_ARM">腕</string>
 	<string name="header_L_UPPER_LEG">脚</string>
+	<string name="history_undo_tip">元に戻す：[EDIT]</string>
+	<string name="history_undo_none">最後の変更を元に戻します。</string>
+	<string name="history_redo_tip">やり直す：[EDIT]</string>
+	<string name="history_redo_none">最後に元に戻した変更をやり直します。</string>
+	<string name="history_kind_rotate">回転</string>
+	<string name="history_kind_move">移動</string>
+	<string name="history_kind_scale">スケール</string>
+	<string name="history_kind_reset">リセット</string>
+	<string name="history_kind_flip">反転</string>
+	<string name="history_kind_recapture">再取得</string>
+	<string name="history_kind_flip_pose">ポーズの反転</string>
+	<string name="history_kind_symmetrize">対称化</string>
+	<string name="history_kind_load">ポーズの読み込み</string>
 
 	<!-- These are names to appear on the UI for the joints/bones/thingos -->
 	<string name="title_mPelvis">アバター全体</string>
@@ -213,11 +226,25 @@
 							<scroll_list.columns label="身体部位" name="joint"/>
 						</scroll_list>
 					</panel>
-					<panel title="顔" name="face_joints_panel">
-						<scroll_list name="face_joints_scroll">
-							<scroll_list.columns label="身体部位" name="joint"/>
-						</scroll_list>
-					</panel>
+					<tab_container title="表情" name="face_tabs">
+						<panel title="調整" name="face_joints_panel">
+							<scroll_list name="face_joints_scroll">
+								<scroll_list.columns label="身体部位" name="joint"/>
+							</scroll_list>
+						</panel>
+						<panel title="プリセット" name="face_presets_panel">
+							<scroll_list name="face_presets_scroll">
+								<scroll_list.columns label="プリセット名" name="load_file_name_column"/>
+								<scroll_list.columns label="日付" name="load_file_date_column"/>
+								<scroll_list.columns label="日付" name="load_file_date_sort_column"/>
+							</scroll_list>
+							<text name="face_preset_strength_label">強度：</text>
+							<slider tool_tip="プリセットを適用する強さを、プリセット本来の強さに対する割合（％）で指定します。" name="face_preset_strength_slider"/>
+							<spinner tool_tip="プリセットを適用する強さを、プリセット本来の強さに対する割合（％）で指定します。" name="face_preset_strength_spinner"/>
+							<button label="適用" tool_tip="クリックすると、選択したプリセットを指定した強度で顔に適用します。後から強度を変更すると、適用した表情に反映されます。" name="button_loadFacePose"/>
+							<button label="選択部位に適用" tool_tip="クリックすると、「調整」タブで選択した顔のボーンだけに、選択したプリセットを指定した強度で適用します。" name="button_loadFacePoseSelected"/>
+						</panel>
+					</tab_container>
 					<tab_container title="手" name="hands_tabs">
 						<panel title="調整" name="hands_joints_panel">
 							<scroll_list name="hand_joints_scroll">
@@ -255,18 +282,41 @@
 						<button label="ポージング開始" label_selected="ポージング停止" tool_tip="許可されている場合は、選択したアバターまたはアニメシュのポーズを開始します。" name="start_stop_posing_button"/>
 						<button label="Ｔポーズにセット" tool_tip="ダブルクリックすると、選択したアバターが「Ｔポーズ」に設定されます。" name="set_t_pose_button"/>
 					</panel>
-					<panel title="設定" name="settings_panel">
-						<text name="trackpad_sensitivity_label">
-							トラックパッドの感度：
-						</text>
-						<slider tool_tip="トラックボールの感度を調整します。" name="trackpad_sensitivity_slider"/>
-						<check_box label="閉じたらポーズを止める" tool_tip="ポーズを止めないことは、多くの作業を行っていて、誤ってポーズを失いたくない場合に役に立ちます。" name="stop_posing_on_close_checkbox"/>
-						<check_box label="保存時にＢＶＨを書き込む" tool_tip="ポーズを保存するときに、ＢＶＨファイルも作成します。このファイルは、「ビルド」＞「アップロード」＞「アニメーション」からアップロードして、自分自身または他のユーザーにインワールドのポーズを与えることができます。ＢＶＨにはオリジナルの作業が必要なので、ジョイントの「ベース」をゼロにリセットする必要があります。" name="also_save_bvh_checkbox"/>
-						<check_box label="上書きを確認" tool_tip="ポーズを保存するときに、ファイルがすでに存在する場合は、上書きすることを確認するために、もう一度保存ボタンをクリックする必要があります。" name="confirm_overwrite_on_save_checkbox"/>
-						<check_box label="自然な配置を使用する" tool_tip="デフォルトでは、スケルトンの関節の回転は不自然です。これにより、ポーズが複雑になります。チェックすると、関節がより自然に回転します。" name="natural_direction_checkbox"/>
-						<check_box label="ジョイント部にマーカーを表示" tool_tip="視覚的なポージングにジョイント部の選択を支援するための小さなインジケーターを表示します。" name="show_joint_markers_checkbox"/>
-						<check_box label="編集モードでＤｏＦを有効化" tool_tip="マニピュレータを使用すると、通常は被写界深度が自動的に無効になります。これにより、ポーズやプリムを編集するときに被写界深度がオンのままになります。" name="dof_edit_mode_checkbox"/>
-					</panel>
+					<tab_container title="設定" name="settings_tabs">
+						<panel title="一般" name="settings_panel">
+							<text name="trackpad_sensitivity_label">
+								トラックパッドの感度：
+							</text>
+							<slider tool_tip="トラックボールの感度を調整します。" name="trackpad_sensitivity_slider"/>
+							<check_box label="閉じたらポーズを止める" tool_tip="ポーズを止めないことは、多くの作業を行っていて、誤ってポーズを失いたくない場合に役に立ちます。" name="stop_posing_on_close_checkbox"/>
+							<check_box label="閉じるときに自動保存" tool_tip="閉じるときにポージングを停止する場合、未保存の変更が３つ以上ある対象のポーズを先に保存します。自分と各アニメッシュにつき「Autosave - 名前」のポーズが１つ作られ、毎回上書きされます。１０個を超えると古いものから削除されます。自分で保存したポーズが上書きや削除されることはありません。" name="autosave_on_close_checkbox"/>
+							<check_box label="保存時にＢＶＨを書き込む" tool_tip="ポーズを保存するときに、ＢＶＨファイルも作成します。このファイルは、「ビルド」＞「アップロード」＞「アニメーション」からアップロードして、自分自身または他のユーザーにインワールドのポーズを与えることができます。ＢＶＨにはオリジナルの作業が必要なので、ジョイントの「ベース」をゼロにリセットする必要があります。" name="also_save_bvh_checkbox"/>
+							<check_box label="上書きを確認" tool_tip="ポーズを保存するときに、ファイルがすでに存在する場合は、上書きすることを確認するために、もう一度保存ボタンをクリックする必要があります。" name="confirm_overwrite_on_save_checkbox"/>
+							<check_box label="自然な配置を使用する" tool_tip="デフォルトでは、スケルトンの関節の回転は不自然です。これにより、ポーズが複雑になります。チェックすると、関節がより自然に回転します。" name="natural_direction_checkbox"/>
+							<check_box label="ジョイント部にマーカーを表示" tool_tip="視覚的なポージングにジョイント部の選択を支援するための小さなインジケーターを表示します。" name="show_joint_markers_checkbox"/>
+							<check_box label="編集モードでＤｏＦを有効化" tool_tip="マニピュレータを使用すると、通常は被写界深度が自動的に無効になります。これにより、ポーズやプリムを編集するときに被写界深度がオンのままになります。" name="dof_edit_mode_checkbox"/>
+						</panel>
+						<panel title="操作" name="marker_settings_panel">
+							<text name="marker_scale_joint_label">ジョイント</text>
+							<text name="marker_scale_label">ドットのサイズ</text>
+							<text name="gimbal_scale_label">ジンバル</text>
+							<text name="scale_body_label">体</text>
+							<spinner tool_tip="体、その他のジョイント、衝突ボリュームのドットのサイズです。" name="marker_scale_body_spinner"/>
+							<spinner tool_tip="体とその他のジョイントの、回転・移動ジンバルのサイズです。" name="gimbal_scale_body_spinner"/>
+							<text name="scale_face_label">顔</text>
+							<spinner tool_tip="顔のジョイントのドットのサイズです。" name="marker_scale_face_spinner"/>
+							<spinner tool_tip="顔のジョイントの、回転・移動ジンバルのサイズです。" name="gimbal_scale_face_spinner"/>
+							<text name="scale_hands_label">手</text>
+							<spinner tool_tip="手のジョイントのドットのサイズです。" name="marker_scale_hands_spinner"/>
+							<spinner tool_tip="手のジョイントの、回転・移動ジンバルのサイズです。" name="gimbal_scale_hands_spinner"/>
+							<text name="marker_color_label">ジョイントのドットの色：</text>
+							<color_swatch tool_tip="ジョイントのドットの色です。" name="marker_color_swatch"/>
+							<text name="marker_color_swatch_label">ドット</text>
+							<color_swatch tool_tip="マウスカーソルの下にあるジョイントのドットの色です。" name="marker_highlight_color_swatch"/>
+							<text name="marker_highlight_color_swatch_label">ハイライトされたドット</text>
+							<check_box label="接続線を表示" tool_tip="ジョイントのドットの間に線を引きます。線はジョイントのマーカーを表示しているときにのみ引かれます。" name="show_marker_lines_checkbox"/>
+						</panel>
+					</tab_container>
 				</tab_container>
 				<button tool_tip="視覚マニピュレータのオン／オフを切り替えます。" name="toggleVisualManipulators"/>
 			</panel>
@@ -311,6 +361,7 @@
 					<button tool_tip="ダブルクリックすると、選択したすべての身体部位が最初にポーズを開始したときの状態に戻ります。" name="poser_joint_reset"/>
 					<button tool_tip="複数のジョイントを変更する場合、すべてのジョイントが同じ回転になるのではなく、それぞれが同じ量だけ変更されます。ジンバルロックを解除するためにも使用されます。" name="delta_mode_toggle"/>
 					<button tool_tip="選択した手足の回転をワールド内でロックします。ワールド内でロックされた手足は、親側の手足が動いてもワールド内で同じ回転を維持します。例えば、目をロックして頭を回しても、目は（ほぼ）同じ方向を向き続けます。" name="toggle_LockWorldRotation"/>
+					<button tool_tip="選択した手や足を現在の位置に固定します。固定したジョイントは、体の他の部分を動かしてもその場にとどまります。例えば、両足を固定して骨盤を下げると、しゃがんだ姿勢になります。手首と足首で使用でき、腕や脚は自然に曲がります。もう一度クリックすると解除します。" name="toggle_PinJoint"/>
 					<button label="ミラー" tool_tip="鏡のように反対側の関節を変えます。" name="button_toggleMirrorRotation"/>
 					<button label="対称" tool_tip="反対側のジョイントも同様に変更します。" name="button_toggleSympatheticRotation"/>
 					<button label="Ｗ" tool_tip="ワールドを基準に回転変更を行います。" name="poser_world_frame_toggle"/>

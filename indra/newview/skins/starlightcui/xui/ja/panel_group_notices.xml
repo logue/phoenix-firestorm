@@ -35,6 +35,7 @@
 		<text name="lbl5">
 			添付：
 		</text>
+		<text name="string">添付したいアイテムをここにドラッグアンドドロップしてください：</text>
 		<text name="drag_and_drop_help">
 			添付したいアイテムをここにドラッグアンドドロップしてください：
 		</text>
@@ -47,6 +48,8 @@
 		<text name="lbl">
 			アーカイブ通知
 		</text>
+		<text name="lbl3b">件名：</text>
+		<text name="lbl5b">内容：</text>
 		<text name="lbl2">
 			新しい通知を送信するには、＋ボタンを押してください。
 		</text>

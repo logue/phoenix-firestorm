@@ -49,6 +49,8 @@
 			<button label="ログをクリア…" name="clear_log"/>
 			<button label="会話履歴を削除…" name="delete_transcripts"/>
 			<check_box label="近くのチャットの会話ログを保存する" tool_tip="近くのチャットのメッセージテキストをハードドライブに記録します。" name="LogNearbyChat"/>
+			<check_box label="１対１のＩＭ履歴をサーバーからダウンロードする" tool_tip="他のデバイスでのメッセージも含め、サーバー上の１対１のＩＭ履歴をこのコンピュータに保存します。このビューアを使用するすべてのアカウントに適用され、「ログと会話履歴」が必要です。" name="ChatServiceEnabled"/>
+			<text name="ChatServiceEnabled_requires_restart">（要再起動）</text>
 			<!--
 			<text name="log_location_label">
 				保存先：
@@ -136,6 +138,13 @@
 			</text>
 			<fs_copytrans_inventory_drop_target tool_tip="インベントリから、渡したいアイテムをドラッグ＆ドロップします。" name="autoresponse_item"/>
 			<button label="クリア" name="clear_autoresponse_item"/>
+			<text name="autoresponse_variables_label">
+				すべての自動応答で使用できる変数：
+ • #n：相手の名前
+ • #tl、#tu、#ts：ローカル時間、UTC、SLT
+ • #p：現在地
+ • #i：離席時間（分）
+			</text>
 		</panel>
 	</tab_container>
 </panel>

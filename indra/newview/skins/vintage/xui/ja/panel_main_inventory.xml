@@ -9,6 +9,7 @@
 	<panel.string name="ItemcountUnknown">
 		[ITEM_COUNT]個のアイテムを取得しました。[FILTER]
 	</panel.string>
+	<panel.string name="inventory_title">インベントリ</panel.string>
 	<menu_bar name="inventory_menu_bar">
 		<menu label="インベントリ" name="inventory_inventory_menu">
 			<menu_item_call name="inventory_open" label="開く"/>
@@ -38,6 +39,7 @@
 			<menu_item_call name="inventory_new_script" label="新しいスクリプト"/>
 			<menu_item_call name="inventory_new_note" label="新しいノートカード"/>
 			<menu_item_call name="inventory_new_gesture" label="新しいジェスチャー"/>
+			<menu_item_call label="新しいマテリアル" name="inventory_new_material"/>
 			<menu name="inventory_new_clothes" label="新しい衣装">
 				<menu_item_call name="inventory_new_shirt" label="新しいシャツ"/>
 				<menu_item_call name="inventory_new_pants" label="新しいズボン"/>
@@ -91,11 +93,18 @@
 			<menu_item_check name="inventory_filter_only_modify" label="修正可のみ"/>
 			<menu_item_check name="inventory_filter_only_copy" label="複製可のみ"/>
 			<menu_item_check name="inventory_filter_only_transfer" label="再販・譲渡可のみ"/>
+			<menu_item_check label="複合のみ" name="inventory_filter_coalesced_objects_only"/>
 		</menu>
 	</menu_bar>
 	<layout_stack name="nav_stack">
+		<layout_panel name="nav_buttons">
+			<button tool_tip="戻ります。" name="back_btn"/>
+			<button tool_tip="進みます。" name="forward_btn"/>
+			<button tool_tip="上の階層に移動します。" name="up_btn"/>
+		</layout_panel>
 		<layout_panel name="filter_panel">
-			<filter_editor label="インベントリをフィルタ" name="１つ以上の単語を入力して検索します。２つ以上単語を入力する時は「+」でつなぎます。"/>
+			<filter_editor label="インベントリをフィルタ" tool_tip="検索する単語を１つ以上入力し、「+」で区切ってください。" name="inventory search editor"/>
+			<button tool_tip="表示モードを切り替えます。" name="view_mode_btn"/>
 		</layout_panel>
 	</layout_stack>
 	<button name="collapse_btn" label="折り畳む"/>

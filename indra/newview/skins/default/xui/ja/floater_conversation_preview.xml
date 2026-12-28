@@ -6,4 +6,7 @@
 	<text name="page_label" value="ページ" />
 	<button tool_tip="チャット履歴を別ウィンドウで開きます。" name="open_external_btn" />
 	<button tool_tip="この履歴を検索します。" name="search_btn"/>
+	<panel name="chat_service_loading">
+		<text name="chat_service_loading_text" value="読み込んでいます…"/>
+	</panel>
 </floater>

@@ -42,6 +42,7 @@
 			</combo_box>
 			<slider label="環境遷移時間:" tool_tip="手動で環境を変更した場合に、現在の設定から変化していく時間を秒単位で設定します。０にすると瞬時に切り替わるようになります。" name="manual_environment_change_transition_period"/>
 			<check_box label="セッションを越えて環境設定を保持" tool_tip="次回ログイン時にも現在の環境設定を保持するようにします。" name="EnvironmentPersistAcrossLogin"/>
+			<check_box label="テレポート後に共有された環境に切り替える" tool_tip="テレポートのたびに個人の環境設定を破棄し、リージョンまたは区画の環境を使用します。" name="SwitchToSharedEnvAfterTeleport"/>
 			<check_box label="環境キーバインドを繰り返し使用したときに共有環境に戻す" tool_tip="キーバインド（例：Ctrl＋Shift＋y）を繰り返して要求されたプリセットと共有環境を交互に切り替えます。" name="FSRepeatedEnvTogglesShared"/>
 			<!-- <FS:TP> [FIRE-36987] Selectable avatar loading/bakefail cloud color -->
 			<text name="FSCloudColorLabel">
@@ -223,6 +224,7 @@
 		</panel>
 		<panel label="ビルド２" name="BuildTab2">
 			<check_box label="オブジェクトを掴んで移動するのにCtrl+マウスを使用" tool_tip="チェックを入れると、オブジェクトを掴んで移動するのに、Ctrlキーを押しながらマウスで操作できるようになります。" name="FSEnableGrab"/>
+			<check_box label="Ctrlキー＋マウスで画面上のＨＵＤを移動する" tool_tip="チェックすると、ビルドツールを開かなくても、Ctrlキーを押しながら変更可能なＨＵＤをドラッグして画面上で移動できます。" name="FSCtrlDragHUDs"/>
 			<check_box label="ビルドモードにおいて、CapsLockの状態でテクスチャの面をクリック-ドラッグまたはクリック-スケールする" tool_tip="チェックを入れると、ビルドモードでCAPSロックオンの状態で、テクスチャの面をクリック-ドラッグ、クリック-スケールできるようになります。この機能はまだ実験段階ですので、ご利用には十分な注意を払って下さい。" name="FSExperimentalDragTexture"/>
 			<check_box label="アップロード中にアニメーションを自分のアバターで確認" tool_tip="ここにチェックを入れると、アニメーションのアップロード処理中に自分のアバターでそのアニメーションを再生して確認できます。" name="FSUploadAnimationOnOwnAvatar"/>
 			<check_box label="アニメーションプレビューの詳細情報は常に展開する" tool_tip="アニメーションプレビューフローターの詳細なアニメーション情報をデフォルトで展開します。" name="FSAnimationPreviewExpanded"/>

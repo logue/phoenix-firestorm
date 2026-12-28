@@ -72,6 +72,7 @@ Ctrlキーを押しながら、メンバー名をクリックすることで複�
 		</panel>
 	</tab_container>
 	<panel name="members_footer">
+		<text name="static">割当られた役割</text>
 		<text name="assigned_roles_label">
 			割当られた役割
 		</text>
@@ -93,6 +94,7 @@ Ctrlキーを押しながら、メンバー名をクリックすることで複�
 		<text name="static4">
 			割り当てられたメンバー
 		</text>
+		<text name="members_not_loaded">メンバーが読み込まれていません</text>
 		<check_box label="明らかなメンバー" name="role_visible_in_list" tool_tip="グループ外の人が一般タブを見たときに、この役割のメンバーが表示されるかどうかを設定します。"/>
 		<text name="static5">
 			許可された能力

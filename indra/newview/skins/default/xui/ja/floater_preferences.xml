@@ -20,6 +20,7 @@
 		<panel label="高度な設定" name="advanced1"/>
 		<panel label="ＵＩ" name="ui"/>
 		<panel label="操作" name="controls"/>
+		<panel label="ゲームコントロール" name="game_control"/>
 		<panel label="スキン" name="skins"/>
 		<panel label="クラッシュ報告" name="crashreports"/>
 		<panel label="Firestorm" name="firestorm"/>

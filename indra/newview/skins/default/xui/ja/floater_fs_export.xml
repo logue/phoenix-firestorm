@@ -15,6 +15,7 @@
 	<floater.string name="title_textures">
 		[OBJECT]のバックアップ－テクスチャを取得しています…
 	</floater.string>
+	<floater.string name="nothing_exportable">選択したものの中にバックアップできるものがありません。（制作者かつ所有者である必要があります）</floater.string>
 	<layout_stack name="resizing_stack">
 		<layout_panel name="control_panel">
 			<text name="SelectionInfoText">

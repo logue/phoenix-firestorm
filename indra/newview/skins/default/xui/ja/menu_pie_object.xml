@@ -66,7 +66,9 @@
 				<pie_slice label="パーティクル" name="Mute Particle"/>
 			</pie_menu>
 			<pie_menu label="スクリプト　＞" name="ScriptsMenu">
-				<pie_menu label="コンパイル ＞" name="CompileScriptsMenu"/>
+				<pie_menu label="コンパイル ＞" name="CompileScriptsMenu">
+					<pie_slice label="Lua上のLSL" name="CompileLSLonLuau"/>
+				</pie_menu>
 				<pie_slice label="スクリプトリセット" name="Object Reset Scripts"/>
 				<pie_slice label="スクリプトを実行" name="Object Set Scripts to Running"/>
 				<pie_slice label="スクリプトを停止" name="Object Set Scripts to Not Running"/>

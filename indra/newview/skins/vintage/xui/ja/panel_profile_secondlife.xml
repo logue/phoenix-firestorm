@@ -70,6 +70,7 @@
 	<text name="Groups:" value="グループ："/>
 	<button name="group_invite" label="＋" tool_tip="グループに招待する。" label_selected="＋"/>
 	<text name="About:" value="概要："/>
+	<button tool_tip="プロフィールの「概要」セクションのプレビューを切り替えます。" name="btn_preview"/>
 	<text name="Give item:" value="共有："/>
 	<text name="Give inventory" tool_tip="この人物に渡したいインベントリアイテムをここにドロップしてください。">
 		インベントリアイテムをここにドロップ

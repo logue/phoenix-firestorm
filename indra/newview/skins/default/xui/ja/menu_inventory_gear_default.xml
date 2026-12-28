@@ -14,7 +14,7 @@
 		<menu_item_check label="ライブラリを表示" name="library"/>
 		<!-- </FS:TP> -->
 	</context_menu>
-	<context_menu label="Sorting" name="sorting_menu">
+	<context_menu label="並べ替え" name="sorting_menu">
 		<menu_item_check label="名前で並べ替え" name="sort_by_name"/>
 		<menu_item_check label="新着で並べ替え" name="sort_by_recent"/>
 		<menu_item_check label="フォルダは常に名前で並べ替え" name="sort_folders_by_name"/>

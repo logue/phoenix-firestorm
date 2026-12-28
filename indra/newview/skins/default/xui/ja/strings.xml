@@ -693,6 +693,8 @@ https://secondlife.com/viewer-access-faq
 	<string name="BUTTON_HELP">
 		ヘルプを表示
 	</string>
+	<string name="BUTTON_PIN">位置とサイズを固定</string>
+	<string name="BUTTON_UNPIN">固定を解除（固定したウィンドウは移動やサイズ変更ができません）</string>
 	<string name="BUTTON_SNOOZE">スヌーズ</string>
 	<!-- ToolTips for notecards -->
 	<string name="TooltipNotecardNotAllowedTypeDrop">
@@ -1257,6 +1259,7 @@ https://secondlife.com/viewer-access-faq
 	<string name="PrivilegedLandAccess">
 		代理で土地を売却する
 	</string>
+	<string name="UseGameControlInputs">ゲームパッドの入力を使用します。</string>
 	<string name="SnapshotSavedToDisk">
 		スナップショットを保存しました：[FILENAME]
 	</string>
@@ -2464,7 +2467,7 @@ https://support.secondlife.com よりSecond Lifeのサポートまでお問い�
 		保存しました。
 	</string>
 	<string name="UploadFailed">
-		ファイルのアップロードに失敗しました：
+		ファイルのアップロードに失敗しました：[REASON]
 	</string>
 	<string name="ObjectOutOfRange">
 		スクリプト（オブジェクトが範囲外にあります）
@@ -5758,6 +5761,7 @@ www.secondlife.com から最新バージョンをダウンロードしてくだ�
 	<string name="Command_Omnifilter_Label">包括フィルタ</string>
 	<string name="Command_AvatarAlign_Label">アバターの配置</string>
 	<string name="Command_FaceNearest_Label">最も近いアバターに向ける</string>
+	<string name="Command_CameraBookmarks_Label">カメラブックマーク</string>
 
 	<string name="Command_360_Capture_Tooltip">
 		３６０度の正距円筒図法のスナップショット画像を撮影します。
@@ -5880,6 +5884,7 @@ www.secondlife.com から最新バージョンをダウンロードしてくだ�
 	<string name="Command_RegionTracker_Tooltip">さまざまなリージョンの状況を追跡します。</string>
 	<string name="Command_AvatarAlign_Tooltip">アバターを東西南北のいずれかに向けるか、最も近いアバターの方を向かせます</string>
 	<string name="Command_FaceNearest_Tooltip">20m以内で最も近いアバターの方を向く</string>
+	<string name="Command_CameraBookmarks_Tooltip">カメラの視界を保存して後で呼び出したり、ツアーとして再生したりします。</string>
 	<string name="Command_Group_Titles_Tooltip">アクティブなグループタグを変更します。</string>
 	<string name="Command_Wearable_Favorites_Tooltip">お気に入りの着用物のリストを開きます。</string>
 	<string name="Command_RFO_Tooltip">ビューアにはフレンドのアバターのみが表示され、他のすべてのアバターは削除されます。有効にすると、他のユーザを見えるようにするＴＰが必要になります。</string>
@@ -6064,9 +6069,7 @@ www.secondlife.com から最新バージョンをダウンロードしてくだ�
 	<string name="Collision_PhysicalObject">
 		[NAME]が物理オブジェクトであなたを撃ちました。
 	</string>
-	<string name="Collision_UnknownType">
-		[NAME] caused a collision of unknown type.
-	</string>
+	<string name="Collision_UnknownType">[NAME]が不明な種類の衝突を引き起こしました。</string>
 	<string name="MovelockEnabled">
 		「アバター」＞「移動」＞「移動ロック」が有効になりました。
 	</string>
@@ -6270,6 +6273,16 @@ www.secondlife.com のウェブサイトに接続できるかご確認くださ�
 	<string name="FSCmdLineTrackPosAvatar">[NAME]を追跡します。</string>
 	<string name="FSCmdLineTrackPosNotFound">レーダー上で「[NAME]」に一致するアバターが見つかりませんでした。</string>
 	<string name="FSCmdLineTrackPosMapError">ワールドマップを開くことができません。</string>
+	<string name="FSCmdLineCamBookmarkUsage">カメラブックマーク（使用方法：cmd add [name]、cmd follow [name]、cmd followturn [name]、cmd go [name]、cmd print [name]、cmd tour [name]、cmd stop、cmd list）。printは現在の視界またはブックマークへのリンクを近くのチャットに発言します。followは、Altキーを押しながらクリックした対象、選択中のオブジェクト、または自分のアバターからの相対位置にカメラを保ち、followturnは対象と一緒に回転もします。コマンド名はFSCmdLineCamBookmarkの設定で変更できます。</string>
+	<string name="FSCmdLineCamBookmarkAdded">カメラブックマーク「[NAME]」を追加しました：[LINK]</string>
+	<string name="FSCmdLineCamBookmarkGo">カメラブックマーク「[NAME]」に移動します。</string>
+	<string name="FSCmdLineCamBookmarkNotFound">「[NAME]」に一致するカメラブックマークはありません。</string>
+	<string name="FSCmdLineCamBookmarkRlvLocation">カメラリンクを出力できません。RLVaによってリージョン名が非表示になっています。</string>
+	<string name="FSCmdLineCamTourNotFound">「[NAME]」に一致するカメラツアーはありません。</string>
+	<string name="FSCmdLineCamTourPlaying">カメラツアー「[NAME]」を再生しています。終了するにはEscキーを押してください。</string>
+	<string name="FSCmdLineCamTourStopped">カメラツアーを停止しました。</string>
+	<string name="FSCmdLineCamBookmarkList">カメラブックマーク：[BOOKMARKS]、カメラツアー：[TOURS]</string>
+	<string name="FSCameraTourUnnamed">ツアー</string>
 
 	<string name="FSCmdLineDrawDistanceSet">描画距離が[DISTANCE]ｍに設定されました。</string>
 	<string name="FSCmdLineRollDiceTotal">[DICE]d[FACES][MODIFIER]の合計結果：[RESULT]</string>
@@ -6598,6 +6611,8 @@ Rez時間：[OBJECT_REZ_TIME]
 	<string name="Yes">はい</string>
 	<string name="No">いいえ</string>
 	<string name="FSUrlEntryWearLabel">インベントリフォルダを着用</string>
+	<string name="FSUrlEntryCameraLabel">カメラの視界：</string>
+	<string name="TooltipFSUrlEntryCamera">クリックするとカメラをこの視界に移動します。</string>
 	<string name="TexturePickerOutfitHeader">アイテムのスナップショット</string>
 	<string name="unknown_script">（不明なスクリプト）</string>
 	<string name="FSAreaSearch_Cost_Label">L$ [COST]</string>

@@ -11,6 +11,12 @@
 		<button label="インワールドで再生" label_selected="停止" tool_tip="他人から見えるように再生します。" name="Inworld"/>
 		<button label="ローカルで再生" label_selected="停止" tool_tip="自分だけが見えるように再生します。" name="Locally"/>
 		<button tool_tip="このアニメーションの詳細情報を表示するには展開してください・" name="btn_expand"/>
+		<button tool_tip="ローカルアニメーションを再生または一時停止します。" name="btn_play_pause"/>
+		<button tool_tip="ループを繰り返します。オフにすると最後まで再生します。" name="btn_loop"/>
+		<slider_bar tool_tip="ドラッグしてアニメーションの再生位置を移動します。" name="playback_slider"/>
+		<text name="speed_label">速度：</text>
+		<button tool_tip="再生速度を遅くします。" name="btn_slower"/>
+		<button tool_tip="再生速度を速くします。" name="btn_faster"/>
 	</panel>
 	<!-- <FS:Zi> panel that holds the (optional) advanced animation info and gives size hints to the code -->
 	<panel name="advanced_info_panel">

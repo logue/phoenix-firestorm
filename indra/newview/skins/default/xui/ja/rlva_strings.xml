@@ -192,6 +192,17 @@
 				<key>customizable</key>
 				<boolean>1</boolean>
 			</map>
+			<key>blocked_tplurerequest_remote</key>
+			<map>
+				<key>value</key>
+				<string>相手の住民は、現在要求を受け入れることができません。お手数ですが、後でもう一度試してください。</string>
+				<key>description</key>
+				<string>テレポートのオファーまたはリクエストがブロックされたときに、相手に送信されるメッセージです。</string>
+				<key>label</key>
+				<string>ブロックされたテレポートのオファー／リクエスト（リモート）</string>
+				<key>customizable</key>
+				<boolean>1</boolean>
+			</map>
 			<key>blocked_tplure_remote</key>
 			<map>
 				<key>value</key>

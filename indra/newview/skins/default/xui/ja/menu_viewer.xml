@@ -50,6 +50,8 @@
 		</menu>
 		<menu_item_check label="移動操作" name="Movement Controls"/>
 		<menu_item_check label="カメラ操作" name="Camera Controls"/>
+		<menu_item_call label="カメラリンクをコピー" name="Copy Camera Link"/>
+		<menu_item_check label="カメラブックマーク" name="Camera Bookmarks"/>
 		<menu label="アバターの状態" name="avhealth">
 			<menu_item_call label="アバターのアニメーションを停止する" name="Stop Animating My Avatar"/>
 			<menu_item_call label="アバターのアニメーションを停止＆権限を取り消す" name="Stop Animating My Avatar With Revoke"/>
@@ -154,6 +156,7 @@
 			<menu_item_check label="夕方" name="Sunset"/>
 			<menu_item_check label="夜中" name="Midnight"/>
 			<menu_item_check label="共有された環境を使用" name="Use Shared Environment"/>
+			<menu_item_check label="テレポート後に共有された環境に切り替える" name="Switch to Shared after teleport"/>
 			<menu_item_call label="自分の環境…" name="my_environs"/>
 			<menu_item_call label="環境の個人設定…" name="adjustment_tool"/>
 			<menu_item_check label="雲の動きを一時停止" name="pause_clouds"/>
@@ -252,6 +255,7 @@
 			<menu_item_check label="選択ビームを表示する" name="Show Selection Beam"/>
 			<menu_item_check label="透過をハイライトする" name="Highlight Transparent"/>
 			<menu_item_check label="－透過リグを含む" name="Include Transparent Rigged" />
+			<menu_item_check label="透過プローブをハイライトする" name="Highlight Transparent Probes"/>
 			<menu_item_check label="ポストプロセッシングを無効化" name="No Post"/>
 			<menu label="ＬｏＤ（詳細レベル）の選択" name="Selection level of detail">
 				<menu_item_check label="デフォルト" name="Default lod setting"/>
@@ -334,6 +338,7 @@
 		<menu_item_check label="リダイレクトされたチャット入力を表示" name="Show Redirected Chat Typing"/>
 		<menu_item_check label="リダイレクトされた長文チャット分割" name="Split Long Redirected Chat"/>
 		<menu_item_check label="一時的な装着物を許可" name="Allow Temporary Attachments"/>
+		<menu_item_check label="@touchthisのオブジェクトをクリックで透過する" name="Click Through TouchThis Objects"/>
 		<menu_item_check label="#RLVへの受け渡しを禁止" name="Forbid Give to #RLV"/>
 		<menu_item_check label="着用物の交換をアンロック" name="Wear Replaces Unlocked"/>
 		<menu_item_check label="コンソール…" name="Console"/>
@@ -461,6 +466,7 @@
 			<menu_item_check label="マトリックスを表示する" name="Show Matrices"/>
 			<menu_item_check label="カーソルを乗せた場所の色を表示する" name="Show Color Under Cursor"/>
 			<menu_item_check label="メモリを表示" name="Show Memory"/>
+			<menu_item_check label="ゲームコントローラーの状態を表示" name="Show Game Controller State"/>
 			<menu_item_check label="オブジェクトの更新を表示する" name="Show Updates"/>
 		</menu>
 		<menu label="プロファイリング／テレメトリ" name="Enable / Disable telemetry capture">

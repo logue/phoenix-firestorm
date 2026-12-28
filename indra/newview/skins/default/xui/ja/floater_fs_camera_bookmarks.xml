@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<floater title="カメラブックマーク" name="fs_camera_bookmarks">
+	<string name="invalid_link">（無効なリンク）</string>
+	<string name="following">[NAME]を追従中</string>
+	<string name="following_unnamed">オブジェクトを追従中</string>
+	<string name="show_tours">ツアー　≫</string>
+	<string name="hide_tours">≪　ツアー</string>
+	<string name="compact_view">コンパクト</string>
+	<string name="full_view">フル</string>
+	<string name="no_tours">（ツアーはまだありません）</string>
+	<string name="new_tour_name">マイツアー</string>
+	<string name="pasted_tour_name">貼り付けたツアー</string>
+	<string name="tour_play">再生</string>
+	<string name="tour_stop">停止</string>
+	<string name="tour_status">[TOUR]：地点[NUMBER]／[COUNT]、[NAME]</string>
+	<string name="tour_status_skipped">[TOUR]：地点[NUMBER]／[COUNT]、[NAME]（移動できない[SKIPPED]地点をスキップしました）</string>
+	<string name="tour_duration">地点数：[COUNT]、１周の所要時間：[TIME]</string>
+	<string name="invalid_stop">[NAME]（無効なリンク）</string>
+	<string name="unit_degrees">度</string>
+	<string name="move_orbit_left">左に周回[AMOUNT]°</string>
+	<string name="move_orbit_right">右に周回[AMOUNT]°</string>
+	<string name="move_pan_left">左にパン[AMOUNT]°</string>
+	<string name="move_pan_right">右にパン[AMOUNT]°</string>
+	<string name="move_push_in">近づく[AMOUNT]%</string>
+	<string name="move_pull_out">遠ざかる[AMOUNT]%</string>
+	<string name="move_rise">上昇[AMOUNT]ｍ</string>
+	<string name="move_sink">下降[AMOUNT]ｍ</string>
+	<panel name="bookmarks_panel">
+		<filter_editor label="名前またはリージョンでフィルタ" name="filter"/>
+		<button label="コンパクト" tool_tip="コンパクト表示では、ブックマークの一覧だけを表示します。" name="compact_toggle"/>
+		<button label="≪　ツアー" tool_tip="ツアーパネルの表示／非表示を切り替えます。" name="tours_toggle"/>
+		<scroll_list tool_tip="ダブルクリックするとその視界に移動します。別のリージョンの視界では先にテレポートを確認し、対象を追従する視界ではその対象を追従します。右クリックするとその他の操作が表示されます。CtrlキーまたはShiftキーで複数選択すると、まとめてコピー、削除、ツアーへの追加ができます。" name="bookmarks">
+			<scroll_list.columns label="名前" name="name"/>
+			<scroll_list.columns label="リージョン" name="region"/>
+		</scroll_list>
+		<button label="対象を追従する視界を追加" tool_tip="現在の視界を、カメラの対象からの相対位置で保存します。対象は、Altキーを押しながらクリックしたオブジェクトまたはアバター、なければ選択中のオブジェクト、それもなければ自分のアバターです。" name="add_following"/>
+		<check_box label="対象と一緒に回転" tool_tip="対象の向きに合わせてカメラも回転します。チェックを外すと、カメラは向きを保ったまま対象と一緒に移動します。" name="follow_turns"/>
+		<button label="現在の視界を追加" tool_tip="現在のカメラの視界を、画角と傾きも含めて名前を付けて保存します。" name="add"/>
+		<button label="リンクを貼り付け" tool_tip="クリップボードにあるカメラリンクを追加します。" name="paste"/>
+		<button label="移動" tool_tip="選択した視界にカメラを移動します。別のリージョンにある場合は先にテレポートします。" name="go"/>
+		<button label="リンクをコピー" tool_tip="選択した視界のカメラリンクをコピーします。チャットやノートカードに貼り付けられます。複数選択した場合は「名前: リンク」の形式で１行ずつコピーされます。" name="copy"/>
+		<button label="名前変更" name="rename"/>
+		<button label="現在の視界に更新" tool_tip="選択したブックマークの視界を現在のカメラの視界で置き換えます。" name="update_view"/>
+		<button label="削除" name="delete"/>
+		<button label="上へ" tool_tip="選択したブックマークを上に移動します。" name="move_up"/>
+		<button label="下へ" tool_tip="選択したブックマークを下に移動します。" name="move_down"/>
+	</panel>
+	<panel name="tours_panel">
+		<text name="tour_label">ツアー：</text>
+		<combo_box tool_tip="編集・再生するツアーを選択します。" name="tour_combo"/>
+		<button label="新規" tool_tip="新しい空のツアーを作成します。" name="new_tour"/>
+		<button label="名前変更" name="rename_tour"/>
+		<button label="削除" name="delete_tour"/>
+		<scroll_list tool_tip="ツアーのブックマークです。１つまたは複数選択すると、下の欄で時間とカメラの動きを変更できます。ダブルクリックするとそのブックマークに移動します。" name="stops">
+			<scroll_list.columns label="停止" name="name"/>
+			<scroll_list.columns label="移動（秒）" tool_tip="前の地点からここまで移動する秒数です。" name="fly"/>
+			<scroll_list.columns label="停止（秒）" tool_tip="この地点にとどまる秒数です。" name="hold"/>
+			<scroll_list.columns label="カメラの動き" tool_tip="この地点にとどまっている間のカメラの動きです。" name="move"/>
+		</scroll_list>
+		<button label="ブックマークを追加" tool_tip="左側で選択したブックマークを、順番どおりにこのツアーの最後に追加します。（ツアーがない場合は新しく作成します）" name="add_stops"/>
+		<button label="現在の視界を追加" tool_tip="現在のカメラの視界を、ブックマークに保存せずにこのツアーの最後に追加します。" name="add_current_stop"/>
+		<button label="削除" tool_tip="選択した地点をこのツアーから削除します。" name="remove_stops"/>
+		<button label="上へ" tool_tip="選択した地点を上に移動します。" name="stop_up"/>
+		<button label="下へ" tool_tip="選択した地点を下に移動します。" name="stop_down"/>
+		<text name="stop_editor_label">選択した地点：</text>
+		<spinner label="移動（秒）" tool_tip="カメラが前の地点からこの地点まで移動するのにかかる秒数です。" name="stop_travel"/>
+		<spinner label="停止（秒）" tool_tip="カメラがこの地点にとどまる秒数です。その間は下で設定した動きをします。" name="stop_hold"/>
+		<combo_box tool_tip="この地点に移動するときのカメラの加速と減速の仕方です。「滑らか」はゆっくり動き出してゆっくり到着します。「一定」は速度を保つので、停止しない地点を通り抜ける連続したショットに向いています。「加速」はゆっくり動き出し、「減速」はゆっくり到着します。" name="stop_ease">
+			<combo_box.item label="滑らか" name="smooth"/>
+			<combo_box.item label="一定" name="linear"/>
+			<combo_box.item label="加速" name="ease_in"/>
+			<combo_box.item label="減速" name="ease_out"/>
+		</combo_box>
+		<combo_box tool_tip="地点にとどまっている間のカメラの動き方です。「周回」は注視点の周りを回り、「パン」はその場でカメラの向きを変えます。「近づく」と「遠ざかる」は注視点に対して前後に、「上昇」と「下降」は真上または真下に移動します。" name="stop_move">
+			<combo_box.item label="静止" name="none"/>
+			<combo_box.item label="左に周回" name="orbit_left"/>
+			<combo_box.item label="右に周回" name="orbit_right"/>
+			<combo_box.item label="左にパン" name="pan_left"/>
+			<combo_box.item label="右にパン" name="pan_right"/>
+			<combo_box.item label="近づく" name="push_in"/>
+			<combo_box.item label="遠ざかる" name="pull_out"/>
+			<combo_box.item label="上昇" name="rise"/>
+			<combo_box.item label="下降" name="sink"/>
+		</combo_box>
+		<spinner tool_tip="とどまっている間にカメラが動く量です。「周回」と「パン」は角度、「近づく」と「遠ざかる」は距離に対する割合（％）、「上昇」と「下降」はメートルで指定します。" name="stop_amount"/>
+		<combo_box tool_tip="最後の地点に着いた後の動作です。その場にとどまる、最初の地点からやり直す、地点を逆にたどって往復を繰り返す、から選択します。" name="tour_repeat">
+			<combo_box.item label="１回再生" name="once"/>
+			<combo_box.item label="ループ" name="loop"/>
+			<combo_box.item label="往復" name="bounce"/>
+		</combo_box>
+		<combo_box tool_tip="「直線」は地点から地点へまっすぐ移動します。「曲線」は滑らかなカーブを描いて各地点を通過するので、流れるようなショットになります。（地点を「一定」にして停止時間をなくした場合）" name="tour_path">
+			<combo_box.item label="直線" name="straight"/>
+			<combo_box.item label="曲線" name="curved"/>
+		</combo_box>
+		<spinner label="速度" tool_tip="再生速度です。" name="tour_speed"/>
+		<check_box label="ＵＩを隠す" tool_tip="ツアーの再生中はインターフェイスを隠します。Escキーを押すとツアーが終了し、インターフェイスが再び表示されます。" name="tour_hide_ui"/>
+		<button label="再生" tool_tip="選択した地点（選択していない場合は最初の地点）から順番にカメラを移動します。テレポートが必要な地点や、カメラの制限を超える地点はスキップされます。Escキーを押すか、歩き出すとツアーが終了します。" name="play_tour"/>
+		<button label="地点に移動" tool_tip="選択した地点にカメラを移動します。" name="go_stop"/>
+		<button label="ツアーをコピー" tool_tip="このツアーの名前、オプション、各地点の時間と動きを、配布できるようテキストとしてコピーします。「ツアーを貼り付け」で元のツアーに戻せます。" name="copy_tour"/>
+		<button label="ツアーを貼り付け" tool_tip="クリップボードにあるツアーを新しいツアーとして追加します。" name="paste_tour"/>
+	</panel>
+</floater>
