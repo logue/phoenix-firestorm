@@ -2048,7 +2048,7 @@ https://secondlife.com/support/downloads/
 		<usetemplate yestext="閉じる" name="okbutton"/>
 	</notification>
 	<notification name="KickUser">
-		どのようなメッセージを添えて、ログアウトますか？
+		どのようなメッセージを添えて、ログアウトしますか？
 		<form name="form">
 			<input name="message">あなたは管理者によりログアウトされました。</input>
 			<button text="ＯＫ" name="OK"/>
