@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<floater title="ジョイスティックの設定" name="Joystick">
+<floater title="ジョイスティックの設定" name="3Dconnexion Device">
 	<floater.string name="JoystickDisabled">
 		なし
 	</floater.string>

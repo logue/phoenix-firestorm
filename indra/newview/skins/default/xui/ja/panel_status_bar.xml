@@ -10,8 +10,8 @@
 	<panel.string name="bandwidth_tooltip">
 		帯域幅
 	</panel.string>
-	<panel.string name="time_ampm">
-		[ampm, datetime, slt]　[hour12, datetime, slt]：[min, datetime, slt]：[second, datetime, slt]　[timezone,datetime, slt]
+	<panel.string name="time">
+		[ampm, datetime, slt] [hour12, datetime, slt]：[min, datetime, slt]：[second, datetime, slt] [timezone,datetime, slt]
 	</panel.string>
 	<panel.string name="timeTooltip">
 		[year, datetime, slt]年[month, datetime, slt]月[day, datetime, slt]日（[weekday, datetime, slt]）
@@ -32,7 +32,7 @@
 		<button label="L$を購入" tool_tip="クリックしてL$を購入します。" name="buyL"/>
 	</panel>
 	<panel name="time_and_media_bg" width="280">
-		<text tool_tip="現在時刻（太平洋時間）" name="TimeText" width="130">午前　24：00：00　PST</text>
+		<text tool_tip="現在時刻（太平洋時間）" name="TimeText" width="130">午前 24：00：00 PST</text>
 		<button tool_tip="区画のオーディストリームを再生／停止します。" name="stream_toggle_btn"/>
 		<button tool_tip="すべてのメディア（音楽、ビデオ、Webページ）を開始／停止します。" name="media_toggle_btn"/>
 		<text tool_tip="フレーム毎秒（クリックで上限を調整できます。）" name="FPSText" />
