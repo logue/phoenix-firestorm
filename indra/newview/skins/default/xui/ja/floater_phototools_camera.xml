@@ -63,7 +63,7 @@
 						<joystick_rotate tool_tip="対象に対してカメラを回転させます" name="cam_rotate_stick"/>
 						<button tool_tip="カメラを左に傾けます。" name="roll_left"/>
 						<button tool_tip="カメラを右に傾けます。" name="roll_right"/>
-						<slider_bar tool_tip="カメラを単に近づけたり遠ざけたりします。※注意！　この機能はＲＬのカメラで使われている「ズーム」の動きとは異なります。この機能は画角（FOV1）に影響を与えません。ＲＬと同じ「ズーム」を行いたい場合は「視野角」スライダーをご利用下さい。" name="zoom_slider"/>
+						<slider_bar tool_tip="カメラを単に近づけたり遠ざけたりします。※注意！　この機能はＲＬのカメラで使われている「ズーム」の動きとは異なります。この機能は画角（ＦｏＶ）に影響を与えません。ＲＬと同じ「ズーム」を行いたい場合は「視野角」スライダーをご利用下さい。" name="zoom_slider"/>
 						<joystick_track tool_tip="カメラを上下左右に移動します" name="cam_track_stick"/>
 					</panel>
 					<!-- <FS:Beq> FIRE-34509 Add Camera roll -->
@@ -83,7 +83,7 @@
 				</text>
 			</panel>
 			<panel name="P_Zoom">
-				<text tool_tip="ＲＬで言う「ズーム」をするのがこの機能です。これを使うとビューアの画角（ＦｏＶ）が変わります。「CtＲＬ + 0」または「CtＲＬ + 8」を押しても同様の動きをします。※注意！　フライカム（3D Space Navigator）を有効にしているとこの機能は使えません。" name="T_Zoom">
+				<text tool_tip="ＲＬで言う「ズーム」をするのがこの機能です。これを使うとビューアの画角（ＦｏＶ）が変わります。「Ctrl + 0」または「Ctrl + 8」を押しても同様の動きをします。※注意！　フライカム（3D Space Navigator）を有効にしているとこの機能は使えません。" name="T_Zoom">
 					視野角
 				</text>
 				<button label="Ｄ" tool_tip="デフォルト値に戻します。" name="Reset_Camera_Angle"/>
@@ -126,8 +126,8 @@
 			</panel>
 			<panel name="P_Add_Cam_Opt_Settings">
 				<check_box label="アバタークリックでカメラ位置をリセットしない" tool_tip="通常は、自分自身のアバターをクリックするとカメラ位置がリセットされます。このオプションはこの動作を回避します。" name="clickonavatarkeepscamera"/>
-				<check_box label="テレポート後にカメラ位置をリセット" tool_tip="通常は、同一SIM内では、テレポートした後にカメラ位置はリセットされませんが、このオプションはリセットを有効にします。" name="FSResetCameraOnTP"/>
-				<check_box label="カメラが制限なく動くのを許可" tool_tip="通常はSIMによってオブジェクトの外側にしかカメラを当てられませんが、この制限を無視してオブジェクトの中に入ることができるようになります。再起動が必要です！" name="ignorecameraconstraints"/>
+				<check_box label="テレポート後にカメラ位置をリセット" tool_tip="通常は、同一ＳＩＭ内では、テレポートした後にカメラ位置はリセットされませんが、このオプションはリセットを有効にします。" name="FSResetCameraOnTP"/>
+				<check_box label="カメラが制限なく動くのを許可" tool_tip="通常はＳＩＭによってオブジェクトの外側にしかカメラを当てられませんが、この制限を無視してオブジェクトの中に入ることができるようになります。再起動が必要です！" name="ignorecameraconstraints"/>
 				<check_box label="アバターが動いたらカメラ位置をリセット" tool_tip="自分自身のアバターを動かしたらカメラ位置をデフォルトの位置に戻します。" name="resetcameraonmovement"/>
 			</panel>
 		</panel>
@@ -148,7 +148,7 @@
 				<check_box label="ズームコントロールを有効にする（ヒント参照！）" tool_tip="ズームコントロールの機能を利用するには、「ズーム軸のマッピング」の値を「4」以上に設定する必要があります。" name="CB_Zoom_Control"/>
 				<check_box label="自動水平（カメラの横揺れを回避）" name="CB_Auto_Leveling"/>
 				<check_box label="アバター移動に３Ｄマウスを利用" name="CB_3D_Mouse_Avatar"/>
-				<check_box label="オブジェクト移動（ビルド）に３Ｄマウスを使用" tool_tip="オブジェクトを制作したり修正したりする時にも３Ｄマウスを使用します。" name="CB_3D_Mouse_Build"/>
+				<check_box label="オブジェクト移動（ビルド）に３Ｄマウスを使用" tool_tip="オブジェクトをビルドしたり編集したりする時にも３Ｄマウスを使用します。" name="CB_3D_Mouse_Build"/>
 			</panel>
 		</panel>
 	</tab_container>

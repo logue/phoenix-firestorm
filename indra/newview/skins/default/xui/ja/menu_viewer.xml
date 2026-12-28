@@ -223,7 +223,7 @@
 			<menu_item_call label="スクリプト情報（カウンター）" name="Script Info"/>
 			<menu_item_call label="スクリプトの再コンパイル（Ｍｏｎｏ）" name="Mono"/>
 			<menu_item_call label="スクリプトの再コンパイル（ＬＳＬ）" name="LSL"/>
-			<menu_item_call label="LSLスクリプトを再コンパイル（LSL on Lua）" name="LSL on Luau"/>
+			<menu_item_call label="ＬＳＬスクリプトを再コンパイル（LSL on Lua）" name="LSL on Luau"/>
 			<menu_item_call label="Luaスクリプトを再コンパイル" name="Lua"/>
 			<menu_item_call label="スクリプトのリセット" name="Reset Scripts"/>
 			<menu_item_call label="スクリプトを実行中にする" name="Set Scripts to Running"/>
@@ -340,7 +340,7 @@
 		<menu_item_check label="一時的な装着物を許可" name="Allow Temporary Attachments"/>
 		<menu_item_check label="@touchthisのオブジェクトをクリックで透過する" name="Click Through TouchThis Objects"/>
 		<menu_item_check label="#RLVへの受け渡しを禁止" name="Forbid Give to #RLV"/>
-		<menu_item_check label="着用物の交換をアンロック" name="Wear Replaces Unlocked"/>
+		<menu_item_check label="着用時にロックされていないものと交換" name="Wear Replaces Unlocked"/>
 		<menu_item_check label="コンソール…" name="Console"/>
 		<menu_item_check label="制限…" name="Restrictions"/>
 		<menu_item_check label="文章…" name="Strings"/>
@@ -569,7 +569,7 @@
 			<menu_item_check label="アバターのシステム衣服をアニメーション表示" name="Render Avatar Cloth"/>
 			<menu_item_check label="ＶＲＡＭに余裕がないときに描画距離を抑制する" name="Reduce Draw Distance when VRAM is full"/>
 			<menu_item_check label="フォント頂点バッファを収集する" name="Collect Font Vertex Buffers"/>
-			<menu_item_check label="UI画像の頂点バッファを収集" name="Collect UI Image Vertex Buffers"/>
+			<menu_item_check label="ＵＩ画像の頂点バッファを収集" name="Collect UI Image Vertex Buffers"/>
 			<menu_item_check label="シェーダーキャッシュを有効化" name="Enable Shader Cache"/>
 			<menu_item_call label="シェーダーキャッシュをクリア" name="Shader Cache Clear"/>
 		</menu>
@@ -657,7 +657,7 @@
 				<menu_item_call label="スカート" name="Grab Skirt"/>
 			</menu>
 			<menu label="キャラクターテスト" name="Character Tests">
-				<menu_item_call label="容姿をＸＭＬとして保存する" name="Appearance To XML"/>
+				<menu_item_call label="外観をＸＭＬとして保存する" name="Appearance To XML"/>
 				<menu_item_call label="キャラクタージオメトリの切り替え" name="Toggle Character Geometry"/>
 				<menu_item_call label="男性アバターのテスト" name="Test Male"/>
 				<menu_item_call label="女性アバターのテスト" name="Test Female"/>

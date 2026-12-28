@@ -5,9 +5,9 @@
 	<menu_item_check label="ブロック済み／ブラックリスト内のアバターを表示" name="FSRadarShowMutedAndDerendered"/>
 	<context_menu label="名前の表示形式" name="radarNameFormat">
 		<menu_item_check label="表示名" name="radarFmtDN"/>
-		<menu_item_check label="ユーザー名" name="radarFmtUN"/>
+		<menu_item_check label="ユーザ名" name="radarFmtUN"/>
 		<menu_item_check label="表示名（ユーザ名）" name="radarFmtDNUN"/>
-		<menu_item_check label="ユーザー名（表示名）" name="radarFmtUNDN"/>
+		<menu_item_check label="ユーザ名（表示名）" name="radarFmtUNDN"/>
 	</context_menu>
 	<context_menu label="表示する項目" name="visible_columns">
 		<menu_item_check label="ボイス" name="voice_level"/>

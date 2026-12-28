@@ -28,7 +28,7 @@
 	<check_box label="この不動産に属するすべてのリージョンのもの" tool_tip="この不動産に含まれているすべてのリージョンのオブジェクトを返却します。" name="return_estate_wide"/>
 	<button label="返却" name="return_btn"/>
 	<button label="高コライダー取得" tool_tip="衝突する可能性が最も高いオブジェクトのリストを表示します。" name="top_colliders_btn"/>
-	<button label="リージョン再起動" tool_tip="２分間のカウントダウン後、リージョンを再起動します。" name="restart_btn"/>
+	<button label="リージョン再起動" tool_tip="選択した秒数のカウントダウン後、リージョンを再起動します。" name="restart_btn"/>
 	<button label="高負荷スクリプト取得" tool_tip="スクリプトの実行に最も時間を費やしているオブジェクトのリストを表示します。" name="top_scripts_btn"/>
 	<text name="label_restart_delay">
 		秒：

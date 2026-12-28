@@ -124,7 +124,7 @@
 				<button label="ＴＰルアー" tool_tip="他のユーザからのテレポートのオファーです。" name="type_lure"/>
 			</layout_panel>
 			<layout_panel name="buttons_group_5">
-				<button label="ＴＰリクエスト" tool_tip="テレポートのオファーを送信するよう求めるユーザーからのリクエストです。" name="type_tp_request"/>
+				<button label="ＴＰリクエスト" tool_tip="テレポートのオファーを送信するよう求めるユーザからのリクエストです。" name="type_tp_request"/>
 				<button label="ＵＲＬ読み込み" tool_tip="Webサイトにアクセスするためのスクリプト化されたリクエストです。" name="type_load_url"/>
 			</layout_panel>
 		</layout_stack>

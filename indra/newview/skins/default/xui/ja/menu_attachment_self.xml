@@ -13,7 +13,7 @@
 	</context_menu>
 	<menu_item_call label="座る" name="Sit Down Here"/>
 	<menu_item_call label="立つ" name="Stand Up"/>
-	<context_menu label="容姿" name="AppearanceSubmenu">
+	<context_menu label="外観" name="AppearanceSubmenu">
 		<menu_item_call label="着用中…" name="NowWearing"/>
 		<menu_item_call label="アウトフィット…" name="Change Outfit"/>
 		<menu_item_call label="シェイプを編集" name="Edit Shape"/>

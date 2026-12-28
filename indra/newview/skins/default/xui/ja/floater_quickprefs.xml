@@ -46,7 +46,7 @@
 		<text name="control_type_label">
 			タイプ：
 		</text>
-		<combo_box tool_tip="この設定に使用したいユーザーインターフェイスのタイプを選択します。" name="control_type_combo_box">
+		<combo_box tool_tip="この設定に使用したいユーザインターフェイスのタイプを選択します。" name="control_type_combo_box">
 			<!-- do not use <combo_item>Foo</combo_item>, it doesn't work -->
 			<combo_box.item label="チェックボックス" name="Checkbox"/>
 			<combo_box.item label="テキスト" name="Text"/>

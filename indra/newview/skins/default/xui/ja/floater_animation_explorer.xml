@@ -12,6 +12,6 @@
 		<button label="停止" name="stop_btn"/>
 		<button label="停止して取り消し" name="stop_and_revoke_btn"/>
 		<button label="ブラックリスト" name="blacklist_btn"/>
-		<check_box label="所有しているものは表示しない" tool_tip="ここにチェックを入れると、あなたのアバターが所有していいるアニメーション、例えばAOのアニメーションやシステム・デフォルトのアニメーションは表示されません。" name="no_owned_animations_check"/>
+		<check_box label="所有しているものは表示しない" tool_tip="ここにチェックを入れると、あなたのアバターが所有していいるアニメーション、例えばＡＯのアニメーションやシステム・デフォルトのアニメーションは表示されません。" name="no_owned_animations_check"/>
 	</panel>
 </floater>

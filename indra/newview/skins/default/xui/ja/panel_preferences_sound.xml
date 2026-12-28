@@ -342,7 +342,7 @@
 				ここから（サウンドのＵＵＩＤを指定することで）デフォルトのインターフェイスサウンドを変更したり、
 有効、無効にすることができます。初期設定値を確認するにはマウスをＵＵＩＤフィールドの上に乗せて下さい。
 			</text>
-			<filter_editor label="UIサウンドを絞り込む" name="ui_sound_filter" />
+			<filter_editor label="ＵＩサウンドを絞り込む" name="ui_sound_filter" />
 			<scroll_list name="ui_sounds_list">
 				<column label="サウンド" name="ui_sound_label" />
 				<column label="状態" name="ui_sound_status" />

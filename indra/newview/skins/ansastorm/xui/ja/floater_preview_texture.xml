@@ -62,8 +62,8 @@
 		<button label="ＯＫ" name="Keep"/>
 		<button label="破棄" name="Discard"/>
 		<flyout_button label="保存…" name="save_tex_btn">
-			<flyout_button.item label="TGAで保存" name="save_item_tga"/>
-			<flyout_button.item label="PNGで保存" name="save_item_png"/>
+			<flyout_button.item label="ＴＧＡで保存" name="save_item_tga"/>
+			<flyout_button.item label="ＰＮＧで保存" name="save_item_png"/>
 		</flyout_button>
 	</panel>
 </floater>

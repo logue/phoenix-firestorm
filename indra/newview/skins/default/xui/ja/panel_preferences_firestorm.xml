@@ -126,7 +126,7 @@
 			<combo_box tool_tip="選択ビームの色設定を選択します。" name="BeamColor_combo"/>
 			<button label="新規作成" tool_tip="色設定を新規作成します。" name="BeamColor_new"/>
 			<button label="リスト更新" tool_tip="色設定のリストを更新します。" name="BeamColor_refresh"/>
-			<slider label="１秒あたりの発生数：" tool_tip="１秒間に発生するビームの数を秒単位で設定します。４０秒がデフォルトです。" name="FSMaxBeamsPerSecond"/>
+			<slider label="１秒あたりの発生数：" tool_tip="１秒間に送信するビームの更新回数を設定します。デフォルトは４０回です。" name="FSMaxBeamsPerSecond"/>
 			<check_box label="選択ビームを有効にする" tool_tip="この設定を無効にすると、選択ビームがローカルで描画されなくなります。選択ビームが他のアバターに送信されるのを防ぐことはできません。選択を表示したくない場合は、「初期設定」＞「プライバシー」＞「視点」＞「選択ターゲットのヒントを送信しない」で無効にできます。" name="SLPartBeam"/>
 			<check_box label="ＳＬパーティクルチャット" tool_tip="選択データ（選択開始／停止およびグローバル位置）をチャットチャンネル9000に送信します。" name="FSParticleChat"/>
 			<combo_box tool_tip="ビームのパーティクルの形状を選択します。" name="FSBeamShape_combo"/>
@@ -212,7 +212,7 @@
 				個以上
 			</text>
 			<check_box label="クラシックな「売り出し中」の動作を使用" tool_tip="ここにチェックを入れると、「販売対象」のチェックを入れた瞬間にデフォルトのL$10の価格が適用されます。標準では、「販売対象」にチェックを入れた後、価格を修正して「適用」ボタンを押した時に反映されるようになっています。" name="FSCommitForSaleOnChange_toggle"/>
-			<check_box label="インベントリからディスクにテクスチャを保存する時に、デフォルトでTGAでなくPNGで保存するようにする" tool_tip="テクスチャのプレビューウィンドウまたはインベントリのコンテキストメニューで使用する設定です。" name="FSTextureDefaultSaveAsFormat"/>
+			<check_box label="インベントリからディスクにテクスチャを保存する時に、デフォルトでＴＧＡでなくＰＮＧで保存するようにする" tool_tip="テクスチャのプレビューウィンドウまたはインベントリのコンテキストメニューで使用する設定です。" name="FSTextureDefaultSaveAsFormat"/>
 			<text name="text_box_pivotpoint">
 				中心軸のポイント
 			</text>
@@ -231,7 +231,7 @@
 			<check_box label="拡張スクリプト情報の詳細を有効にする" tool_tip="有効にすると、ビルダーに役立つさまざまな詳細を含む基本的なスクリプト情報機能が拡張されます。" name="FSScriptInfoExtended"/>
 			<check_box label="「装着先」メニューの装着スポットをアルファベット順に並べ替える（要再起動）" tool_tip="有効にすると、「装着先」メニューの装着物のスポットのリストがアルファベット順に並び替えられます。" name="FSSortAttachmentSpotsAlphabetically"/>
 			<check_box label="ツールフローターで新式の[APP_NAME]テクスチャパネルを使用する（要再起動）" tool_tip="有効にすると、テクスチャ編集ツールは改良された[APP_NAME]ワークフローを使用し、BlinnPhongの編集が可能になります。（要再起動）" name="FSUseNewTexturePanel"/>
-			<text name="buildaxiscolors_label">制作時のX／Y／Z軸の表示：</text>
+			<text name="buildaxiscolors_label">ビルド時のＸ／Ｙ／Ｚ軸の表示：</text>
 			<color_swatch label="X軸" tool_tip="クリックしてカラーピッカーを開きます。" name="colorswatchXaxis"/>
 			<color_swatch label="Y軸" tool_tip="クリックしてカラーピッカーを開きます。" name="colorswatchYaxis"/>
 			<color_swatch label="Z軸" tool_tip="クリックしてカラーピッカーを開きます。" name="colorswatchZaxis"/>
@@ -260,7 +260,7 @@
 			<check_box label="WebSocket同期を有効にする" name="websocket_sync_enable"/>
 			<text name="websocket_tip">WebSocket待ち受けポート：</text>
 			<check_box label="スクリプトのエラーとデバッグメッセージをWebSocketクライアントに転送する" name="websocket_forward_debug"/>
-			<check_box label="ＬＳＬプリプロセッサを有効にする" tool_tip="ここにチェックを入れるとLSLプリプロセッサが利用できるようになります。" name="preproc_checkbox"/>
+			<check_box label="ＬＳＬプリプロセッサを有効にする" tool_tip="ここにチェックを入れるとＬＳＬプリプロセッサが利用できるようになります。" name="preproc_checkbox"/>
 			<check_box label="スクリプト最適化" tool_tip="ここにチェックを入れると、他のスクリプトファイルを読み込んだ時に、参照されていない無駄なコードを表示せずに読みやすさを最適化します。" name="preprocoptimizer_checkbox"/>
 			<check_box label="switch()文の利用" tool_tip="ここにチェックを入れると、スクリプトの制御構造にswitch()文が利用できるようになります。" name="preprocswitch_checkbox"/>
 			<check_box label="簡単なリスト追加" tool_tip="ここにチェックを入れると、リストに値を追加する場合に簡単な方法を利用することができるようになります。" name="preproclazy_checkbox"/>

@@ -216,7 +216,7 @@
 		<usetemplate yestext="ＯＫ" name="okbutton"/>
 	</notification>
 	<notification name="FavoritesOnLogin">
-		注意：このオプションを有効にすると、このパソコンを使うユーザーは誰でも、あなたのお気に入りの場所を見ることができるようになります。
+		注意：このオプションを有効にすると、このパソコンを使うユーザは誰でも、あなたのお気に入りの場所を見ることができるようになります。
 		<usetemplate yestext="ＯＫ" name="okbutton"/>
 	</notification>
 	<notification name="AllowMultipleViewers">
@@ -380,7 +380,7 @@ L$が不足しているので、このグループに参加することができ
 		<usetemplate yestext="ＯＫ" name="okbutton"/>
 	</notification>
 	<notification name="JoinGroupTrialUser">
-		申し訳ありませんが、トライアルユーザーはグループに参加できません。
+		申し訳ありませんが、トライアルユーザはグループに参加できません。
 		<usetemplate yestext="ＯＫ" name="okbutton"/>
 	</notification>
 	<notification name="JoinGroupMaxGroups">
@@ -547,16 +547,16 @@ L$が不足しているので、このグループに参加することができ
 		ログインするためにパスワードを入力してください。
 	</notification>
 	<notification name="MustHaveAccountToLogIn">
-アバターのユーザー名を入力してください。
+アバターのユーザ名を入力してください。
 
 [CURRENT_GRID]に入るにはアカウントが必要です。今すぐアカウントを作成しますか？
 		<usetemplate notext="もう一度試す" yestext="新しいアカウントを作成" name="okcancelbuttons"/>
 	</notification>
 	<notification name="InvalidCredentialFormat">
-		ユーザー名のフィールドにアバターのユーザー名もしくは氏名を入力してから、再度ログインする必要があります。
+		ユーザ名のフィールドにアバターのユーザ名もしくは氏名を入力してから、再度ログインする必要があります。
 	</notification>
 	<notification name="InvalidGrid">
-		「[GRID]」は、有効なグリッドIDではありません。
+		「[GRID]」は、有効なグリッドＩＤではありません。
 	</notification>
 	<notification name="InvalidLocationSLURL">
 		ログイン位置で有効なグリッドが指定されませんでした。
@@ -925,11 +925,11 @@ L$が不足しているので、このグループに参加することができ
 		物理ライブラリが存在しないため、モデルアップローダの一部の機能が動作しないか、正しく動作しない可能性があります。
 	</notification>
 	<notification name="SoundFileNotRIFF">
-		RIFF WAVEファイルとして認識されません：
+		ＲＩＦＦ ＷＡＶＥファイルとして認識されません：
 [FILE]
 	</notification>
 	<notification name="SoundFileNotPCM">
-		PCM WAVEオーディオファイルとして認識されません：
+		ＰＣＭ ＷＡＶＥオーディオファイルとして認識されません：
 [FILE]
 	</notification>
 	<notification name="SoundFileInvalidChannelCount">
@@ -945,11 +945,11 @@ L$が不足しているので、このグループに参加することができ
 [FILE]
 	</notification>
 	<notification name="SoundFileInvalidHeader">
-		WAVヘッダーにデータチャンクが見つかりません：
+		ＷＡＶヘッダーにデータチャンクが見つかりません：
 [FILE]
 	</notification>
 	<notification name="SoundFileInvalidChunkSize">
-		WAVファイルのチャンクサイズが間違っています：
+		ＷＡＶファイルのチャンクサイズが間違っています：
 [FILE]
 	</notification>
 	<notification name="SoundFileInvalidTooLong">
@@ -991,7 +991,7 @@ L$が不足しているので、このグループに参加することができ
 [FILE]
 	</notification>
 	<notification name="DoNotSupportBulkAnimationUpload">
-		現在[APP_NAME]では、BVH形式のアニメーションファイルの一括アップロードはサポートされていません。
+		現在[APP_NAME]では、ＢＶＨ形式のアニメーションファイルの一括アップロードはサポートされていません。
 	</notification>
 	<notification name="RejectFriendshipRequestsModeSet">
 		受信したフレンドシップリクエストをすべて拒否するモードがオンになっています。
@@ -1293,7 +1293,7 @@ L$が不足しているので、このグループに参加することができ
 	</notification>
 	<notification name="CannotJoinLandSelection">
 		土地を結合できません：
-区画を１つ以上選択する必要があります。
+区画を２つ以上選択する必要があります。
 
 両方の区画をまたいで土地を選択してください。
 	</notification>
@@ -1472,7 +1472,7 @@ https://wiki.secondlife.com/wiki/Adding_Spelling_Dictionaries
 	</notification>
 	<notification name="GodDeleteAllScriptedObjectsByUser">
 		**[AVATAR_NAME]**
-が所有するすべてのスクリプトオブジェクトを、このシム内の他のすべての土地から削除しようとしています。
+が所有するすべてのスクリプトオブジェクトを、このシム内のすべての土地から削除しようとしています。
 操作を続行しますか？
 		<usetemplate notext="キャンセル" yestext="ＯＫ" name="okcancelbuttons"/>
 	</notification>
@@ -1639,10 +1639,10 @@ https://wiki.secondlife.com/wiki/Adding_Spelling_Dictionaries
 		<usetemplate notext="続行" yestext="アカウントを作成…" name="okcancelbuttons"/>
 	</notification>
 	<notification name="LoginCantRemoveUsername">
-		すでに記憶されているユーザーは「アバター」メニューの「初期設定」＞「高度な設定」＞「記憶されたユーザー名」から削除することができます。
+		すでに記憶されているユーザは「アバター」メニューの「初期設定」＞「高度な設定」＞「記憶されたユーザ名」から削除することができます。
 	</notification>
 	<notification name="LoginCantRemoveCurUsername">
-		ログインしているユーザーを忘れた場合は、ログアウトする必要があります。
+		ログインしているユーザを忘れた場合は、ログアウトする必要があります。
 		<usetemplate notext="キャンセル" yestext="確認しログアウト" name="okcancelbuttons"/>
 	</notification>
 	<notification name="LoginPacketNeverReceived">
@@ -1731,7 +1731,7 @@ https://wiki.secondlife.com/wiki/Adding_Spelling_Dictionaries
 		<usetemplate notext="キャンセル" yestext="ＯＫ" name="okcancelbuttons"/>
 	</notification>
 	<notification name="BuyOneObjectOnly">
-		一度に１つ以上のオブジェクトを買うことはできません。オブジェクトを１つだけ選んでもう一度お試しください。
+		一度に複数のオブジェクトを買うことはできません。オブジェクトを１つだけ選んでもう一度お試しください。
 	</notification>
 	<notification name="OnlyCopyContentsOfSingleItem">
 		一度に複数のアイテムの中身をコピーできません。
@@ -1762,15 +1762,15 @@ https://wiki.secondlife.com/wiki/Adding_Spelling_Dictionaries
 
 テクスチャ[TEXTURE_NUM]が不透明な場合は、テクスチャが完全に読み込まれるのを待ってから、もう一度「適用」をクリックしてください。
 
-アルファは地形マテリアル（PBR Metallic Roughness）でalphaMode="MASK"かつdoubleSided=falseの場合のみサポートされています。
+アルファは地形マテリアル（ＰＢＲメタリック／粗さ）でalphaMode="MASK"かつdoubleSided=falseの場合のみサポートされています。
 	</notification>
 	<notification name="InvalidTerrainAlpha">
 		リージョンのテクスチャを設定できませんでした：
 地形テクスチャ[TEXTURE_NUM]に透過が含まれています。現在、地形テクスチャでは透過はサポートされていません。
 
-テクスチャ[TEXTURE_NUM]を不透明なRGB画像に置き換えてから、もう一度「適用」をクリックしてください。
+テクスチャ[TEXTURE_NUM]を不透明なＲＧＢ画像に置き換えてから、もう一度「適用」をクリックしてください。
 
-アルファは地形マテリアル（PBR Metallic Roughness）でalphaMode="MASK"かつdoubleSided=falseの場合のみサポートされています。
+アルファは地形マテリアル（ＰＢＲメタリック／粗さ）でalphaMode="MASK"かつdoubleSided=falseの場合のみサポートされています。
 	</notification>
 	<notification name="InvalidTerrainSize">
 		リージョンの地形テクスチャを設定できませんでした：
@@ -1792,7 +1792,7 @@ https://wiki.secondlife.com/wiki/Adding_Spelling_Dictionaries
 	</notification>
 	<notification name="InvalidTerrainMaterialDoubleSided">
 		リージョンのマテリアルを設定できませんでした：
-地形マテリアル[MATERIAL_NUM]は両面です。現在、PBR地形では両面マテリアルはサポートされていません。
+地形マテリアル[MATERIAL_NUM]は両面です。現在、ＰＢＲ地形では両面マテリアルはサポートされていません。
 
 マテリアル[MATERIAL_NUM]をdoubleSided=falseのマテリアルに置き換えてください。
 	</notification>
@@ -1861,7 +1861,7 @@ https://wiki.secondlife.com/wiki/Adding_Spelling_Dictionaries
 		[AGENT]が、[ESTATE]の[LIST_TYPE]リストから削除されました。
 	</notification>
 	<notification name="CanNotChangeAppearanceUntilLoaded">
-		衣装およびシェイプが読み込まれるまでは、容姿の変更はできません。
+		衣装およびシェイプが読み込まれるまでは、外観の変更はできません。
 	</notification>
 	<notification name="UsavedWearableChanges">
 		保存されていない変更があります。
@@ -1932,8 +1932,8 @@ https://secondlife.com/support/downloads/
 		<usetemplate ignoretext="ブラウザを起動して、セキュリティ問題の報告方法を確認するとき" notext="キャンセル" yestext="ＯＫ" name="okcancelignore"/>
 	</notification>
 	<notification name="WebLaunchQAWiki">
-		[CURRENT_GRID] QA（品質保証）Wikiをご覧ください。
-		<usetemplate ignoretext="ブラウザを起動して、QA Wikiを閲覧するとき" notext="キャンセル" yestext="ＯＫ" name="okcancelignore"/>
+		[CURRENT_GRID] ＱＡ（品質保証）Wikiをご覧ください。
+		<usetemplate ignoretext="ブラウザを起動して、ＱＡ Wikiを閲覧するとき" notext="キャンセル" yestext="ＯＫ" name="okcancelignore"/>
 	</notification>
 	<notification name="WebLaunchPublicIssue">
 		[CURRENT_GRID] Public Issue Trackerにアクセスして、バグやその他の問題を報告できます。
@@ -1958,7 +1958,8 @@ https://secondlife.com/support/downloads/
 		<usetemplate ignoretext="オブジェクトを所有者に返却するとき" notext="キャンセル" yestext="ＯＫ" name="okcancelignore"/>
 	</notification>
 	<notification name="GroupLeaveConfirmMember">
-		現在、あなたは &lt;nolink&gt;[GROUP]&lt;/nolink&gt;グループのメンバーです。グループから脱退しますか？
+		グループ「&lt;nolink&gt;[GROUP]&lt;/nolink&gt;」から脱退しますか？
+現在、このグループに再び参加するには、L$ [COST]の費用がかかります。
 		<usetemplate notext="キャンセル" yestext="ＯＫ" name="okcancelbuttons"/>
 	</notification>
 	<notification name="GroupLeaveConfirmMemberNoFee">
@@ -2082,7 +2083,7 @@ https://secondlife.com/support/downloads/
 		[DISPLAY_NAME]さん、
 
 現実の世界と同じく、Second Lifeでも新しい名前が浸透するには時間がかかります。
-[https://community.secondlife.com/knowledgebase/%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%8A%E3%83%AC%E3%83%83%E3%82%B8%E3%83%99%E3%83%BC%E3%82%B9/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E5%90%8D%E3%81%A8%E8%A1%A8%E7%A4%BA%E5%90%8D-r1333/ ユーザー名と表示名]が、オブジェクトやスクリプト、検索結果などに更新されるまで、数日かかりますのでご了承ください。
+[https://community.secondlife.com/knowledgebase/%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%8A%E3%83%AC%E3%83%83%E3%82%B8%E3%83%99%E3%83%BC%E3%82%B9/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E5%90%8D%E3%81%A8%E8%A1%A8%E7%A4%BA%E5%90%8D-r1333/ ユーザ名と表示名]が、オブジェクトやスクリプト、検索結果などに更新されるまで、数日かかりますのでご了承ください。
 	</notification>
 	<notification name="SetDisplayNameBlocked">
 		申し訳ありませんが、現在表示名は変更できません。システムエラーと思われる場合は、グリッドのサポートにお問い合わせください。
@@ -2694,7 +2695,7 @@ https://community.secondlife.com/knowledgebase/%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83
 
 ⑴嫌がらせの報告の手順。居住者が、[CURRENT_GRID]権限システムを悪用していると思われる場合（たとえば、CopyBotまたは同様のコピーツールを使用して、知的財産権を侵害していると思われる場合）は、不正使用報告を提出することができます。不正行為チームは、[SECOND_LIFE][http://secondlife.com/corporate/tos.php 利用規約]や、[http://jp.secondlife.com/corporate/cs.php コミュニティ・スタンダード]に違反する行為を調査し、に違反する行為に対する適切な処罰を下します。ただし、担当チームは[SECOND_LIFE]の世界からコンテンツを削除して欲しいというリクエストには応じません。
 
-⑵ＤＣＭＡまたはコンテンツ削除プロセス。[CURRENT_GRID]からコンテンツの削除をリクエストするには、[https://www.lindenlab.com/legal/intellectual-property-infringement-notification-policy ＤＣＭＡポリシー]に規定されている有効な権利侵害通知を提出する必要があります。
+⑵ＤＭＣＡまたはコンテンツ削除プロセス。[CURRENT_GRID]からコンテンツの削除をリクエストするには、[https://www.lindenlab.com/legal/intellectual-property-infringement-notification-policy ＤＭＣＡポリシー]に規定されている有効な権利侵害通知を提出する必要があります。
 
 このまま嫌がらせの報告を続けたい場合は、このウィンドウを閉じて報告の送信を完了してください。特定のカテゴリ「コピーＢｏｔ及び権限の悪用」を選択する必要がある場合があります。
 
@@ -2871,7 +2872,7 @@ Webページにリンクすると、他人がこの場所に簡単にアクセ�
 	</notification>
 	<notification name="AutoWearNewClothing">
 		作成する衣装を自動的に装着しますか？
-		<usetemplate ignoretext="「容姿」を編集中に、作成する衣装を装着するとき" notext="いいえ" yestext="はい" name="okcancelignore"/>
+		<usetemplate ignoretext="「外観」を編集中に、作成する衣装を装着するとき" notext="いいえ" yestext="はい" name="okcancelignore"/>
 	</notification>
 	<notification name="NotAgeVerified">
 		訪問しようとしている場所は、１８歳以上の住人に制限されています。
@@ -3793,10 +3794,10 @@ Webページにリンクすると、他人がこの場所に簡単にアクセ�
 		添付アイテムが保存されました。
 	</notification>
 	<notification name="AppearanceToXMLSaved">
-		容姿をＸＭＬ[PATH]に保存しました。
+		外観をＸＭＬ[PATH]に保存しました。
 	</notification>
 	<notification name="AppearanceToXMLFailed">
-		容姿をＸＭＬに保存できませんでした。
+		外観をＸＭＬに保存できませんでした。
 	</notification>
 	<notification name="SnapshotToComputerFailed">
 		スナップショットを[PATH]に保存できませんでした：ディスクの空き容量が不足しています。
@@ -3944,7 +3945,7 @@ Webページにリンクすると、他人がこの場所に簡単にアクセ�
 	</notification>
 	<notification name="AvatarRezSelfBakedUpdateNotification">
 		（作成後[EXISTENCE]秒経過）
-容姿の更新は、[TIME]秒後に送信されます。
+外観の更新は、[TIME]秒後に送信されます。
 [STATUS]
 	</notification>
 	<notification name="AvatarRezCloudNotification">
@@ -3964,11 +3965,11 @@ Webページにリンクすると、他人がこの場所に簡単にアクセ�
 	</notification>
 	<notification name="AvatarRezEnteredAppearanceNotification">
 		（[EXISTENCE]秒）
-アバター「[NAME]」は、容姿編集モードに入りました。
+アバター「[NAME]」は、外観編集モードに入りました。
 	</notification>
 	<notification name="AvatarRezLeftAppearanceNotification">
 		（[EXISTENCE]秒）
-アバター「[NAME]」は、容姿編集モードを解除しました。
+アバター「[NAME]」は、外観編集モードを解除しました。
 	</notification>
 	<notification name="NoConnect">
 		[PROTOCOL] &lt;nolink&gt;[HOSTID]&lt;/nolink&gt;を使って接続できません。
@@ -3981,11 +3982,11 @@ Webページにリンクすると、他人がこの場所に簡単にアクセ�
 &lt;nolink&gt;[HOSTID]&lt;/nolink&gt;
 
 音声に対して許可する必要があるポートは次のとおりです。
-TCP：80, 443
-UDP：3478, 3479, 5060, 5062, 6250, 12000-32000
+ＴＣＰ：80, 443
+ＵＤＰ：3478, 3479, 5060, 5062, 6250, 12000-32000
 
 ネットワークとファイアウォールの設定を確認してください。
-ルーターのSIP ALG機能を無効にします。
+ルーターのＳＩＰ ＡＬＧ機能を無効にします。
 
 音声通話は利用できなくなります。
 https://wiki.firestormviewer.org/fs_voice
@@ -4012,7 +4013,7 @@ https://wiki.firestormviewer.org/fs_voice
 [TIME]秒後に「[BODYREGION]」の[RESOLUTION]のベークドテクスチャはローカルに反映されます。
 	</notification>
 	<notification name="CannotUploadTexture">
-		テクスチャをアップロードできません。
+		テクスチャ「[NAME]」をアップロードできません。
 [REASON]
 	</notification>
 	<notification name="CannotLoad">
@@ -4111,7 +4112,7 @@ https://wiki.firestormviewer.org/fs_voice
 任意の場所をクリックしてドラッグすると視界を回転させることができます。
 	</notification>
 	<notification label="表示名" name="HintDisplayName">
-		表示名（カスタマイズ可能）を設定します。ユーザー名は固有で変更できませんが、ここで追加する表示名は変更可能です。他の住人の名前の表示方法は初期設定で変更してください。
+		表示名（カスタマイズ可能）を設定します。ユーザ名は固有で変更できませんが、ここで追加する表示名は変更可能です。他の住人の名前の表示方法は初期設定で変更してください。
 	</notification>
 	<notification label="表示" name="HintView">
 		カメラの視点を変更するには、水平・垂直コントロールを使います。Escキーを押すか、移動キーを押すると、視点がリセットされます。
@@ -4126,7 +4127,7 @@ https://wiki.firestormviewer.org/fs_voice
 		メモリプール残量が少なくなっています。クラッシュを避けるため[APP_NAME]の機能の一部は無効になりました。他のアプリケーションを終了し、状況が継続または再発する場合は[APP_NAME]を再起動してください。
 	</notification>
 	<notification name="ForceQuitDueToLowMemory">
-		メモリ不足のため３０秒以内に[APP_NAME]は終了します。
+		メモリ不足のため３０秒後に[APP_NAME]は終了します。
 	</notification>
 	<notification name="SOCKS_NOT_PERMITTED">
 		ルールセットによって許可されていないため、ＳＯＣＫＳ　５プロキシ「[HOST]:[PORT]」が接続を拒絶しました。
@@ -4161,7 +4162,7 @@ https://wiki.firestormviewer.org/fs_voice
 		<usetemplate yestext="ＯＫ" name="okbutton"/>
 	</notification>
 	<notification name="SOCKS_BAD_CREDS">
-		ＳＯＣＫＳ　５ のユーザー名またはパスワードが正しくありません。
+		ＳＯＣＫＳ　５ のユーザ名またはパスワードが正しくありません。
 		<usetemplate yestext="ＯＫ" name="okbutton"/>
 	</notification>
 	<notification name="PROXY_INVALID_HTTP_HOST">
@@ -4177,9 +4178,9 @@ https://wiki.firestormviewer.org/fs_voice
 		<usetemplate yestext="ＯＫ" name="okbutton"/>
 	</notification>
 	<notification name="AuthRequest">
-		「[REALM]」にある「&lt;nolink&gt;[HOST_NAME]&lt;/nolink&gt;」のサイトには、ユーザー名とパスワードが必要です。
+		「[REALM]」にある「&lt;nolink&gt;[HOST_NAME]&lt;/nolink&gt;」のサイトには、ユーザ名とパスワードが必要です。
 		<form name="form">
-			<input text="ユーザー名" name="username"/>
+			<input text="ユーザ名" name="username"/>
 			<input text="パスワード" name="password"/>
 			<button text="送信" name="ok"/>
 			<button text="キャンセル" name="cancel"/>
@@ -4228,7 +4229,7 @@ https://wiki.firestormviewer.org/fs_voice
 		<usetemplate notext="終了しない" yestext="終了" name="okcancelbuttons"/>
 	</notification>
 	<notification name="NoAppearance">
-		容姿エディタは高度な操作モードでのみ利用できます。ログアウトしてモードを変更しますか？
+		外観エディタは高度な操作モードでのみ利用できます。ログアウトしてモードを変更しますか？
 		<usetemplate notext="終了しない" yestext="終了" name="okcancelbuttons"/>
 	</notification>
 	<notification name="NoSearch">
@@ -4663,7 +4664,7 @@ https://wiki.firestormviewer.org/fs_voice
 		フリーズ期間が切れました。仕事に戻ってください。
 	</notification>
 	<notification name="AvatarCantFreeze">残
-		念ながら、そのユーザーをフリーズできません。
+		念ながら、そのユーザをフリーズできません。
 	</notification>
 	<notification name="NowOwnObject">
 		これで、オブジェクト[OBJECT_NAME]の所有者になりました。
@@ -4789,7 +4790,7 @@ https://wiki.firestormviewer.org/fs_voice
 		そのオブジェクトは、見つからないため削除できませんでした。
 	</notification>
 	<notification name="SorryCantEjectUser">
-		残念ながら、そのユーザーを追放することはできません。
+		残念ながら、そのユーザを追放することはできません。
 	</notification>
 	<notification name="RegionSezNotAHome">
 		このリージョンでは、ここにホームの位置を設定できません。
@@ -4973,7 +4974,7 @@ https://wiki.firestormviewer.org/fs_voice
 		[OWNER_ID]が所有しているオブジェクト「[OBJECT_NAME]」によって、あなたはテレポートされています。
 	</notification>
 	<notification name="TeleportedByObjectUnknownUser">
-		不明なユーザーが所有しているオブジェクト「[OBJECT_NAME]」によって、あなたはテレポートされています。
+		不明なユーザが所有しているオブジェクト「[OBJECT_NAME]」によって、あなたはテレポートされています。
 	</notification>
 	<notification name="StandDeniedByObject">
 		「[OBJECT_NAME]」は、この時点であなたが立つことを許可しません。
@@ -5109,7 +5110,7 @@ https://wiki.firestormviewer.org/fs_voice
 		アセットをアップロードできません。
 	</notification>
 	<notification name="CantTeleportCouldNotFindUser">
-		ホームをテレポートするユーザーが見つかりませんでした。
+		ホームをテレポートするユーザが見つかりませんでした。
 	</notification>
 	<notification name="GodlikeRequestFailed">
 		過剰なリクエストで失敗しました。
@@ -5163,7 +5164,7 @@ https://wiki.firestormviewer.org/fs_voice
 		すでに購入の認証を待機しているため、この区画を購入できません。
 	</notification>
 	<notification name="CantBuildOverflowParcel">
-		区画をオーバーフローするため、ここでオブジェクトを構築することはできません。
+		区画をオーバーフローするため、ここでオブジェクトをビルドすることはできません。
 	</notification>
 	<notification name="SelectedMultipleOwnedLand">
 		所有者の違う土地を選びました。選択する面積を小さくして、もう一度試してください。
@@ -5246,7 +5247,7 @@ https://wiki.firestormviewer.org/fs_voice
 		システムは、あなたのリクエストを処理できません。
 	</notification>
 	<notification name="AddPrimitiveFailure">
-		プリミティブ広告を出すには、資金が足りません。
+		プリミティブを作成するための資金が不足しています。
 	</notification>
 	<notification name="RezObjectFailure">
 		資金が足りないため、オブジェクトを作成できません。
@@ -5343,8 +5344,7 @@ http://opensimulator.org/wiki/inventory を使用して問題を修正できま�
 		<usetemplate canceltext="キャンセル" notext="現在のモード" yestext="全てのモード" name="yesnocancelbuttons"/>
 	</notification>
 	<notification name="PreferenceChatDeleteTranscripts">
-		これにより、以前のすべての会話のテキストが削除されます。過去の会話のリストには影響しません。
-.txtおよびtxt.backupの拡張子が付いたすべてのファイルが[FOLDER]フォルダから削除されます。
+		ローカルの会話履歴ファイルと、ダウンロード済みのチャットサービスの履歴を削除します。サーバー上の記録は保持されますが、記録された削除境界以前のものは、このコンピュータでは引き続き非表示になります。過去の会話のリストには影響しません。
 		<usetemplate ignoretext="テキストを削除する前の確認" notext="キャンセル" yestext="ＯＫ" name="okcancelignore"/>
 	</notification>
 	<notification name="ChatServiceHistoryDeleteFailed">
@@ -5645,20 +5645,20 @@ http://opensimulator.org/wiki/inventory を使用して問題を修正できま�
 	<notification name="OverrideVRAMWarning">
 		警告：ＶＲＡＭ検出を無効にすると、不安定になる可能性があります。
 
-ほとんどのユーザーは、この設定を無効のままにして、ビューアとオペレーティング システムに正しい値を決定させる必要があります。
+ほとんどのユーザは、この設定を無効のままにして、ビューアとオペレーティング システムに正しい値を決定させる必要があります。
 
 この設定は、ＶＲＡＭ検出が誤った値を報告している場合を想定しています。慎重に使用し、疑問がある場合はサポートに問い合わせてください。
 		<usetemplate yestext="ＯＫ" name="okbutton"/>
 	</notification>
 	<notification name="CurrencyURIOverrideReceived">
 		このリージョンでは、サードパーティの通貨ポータルを指定することを選択しました。
-Firestorm Viewer を通じて行われる通貨の購入は、お客様（ユーザー）と通貨の提供者または販売者との間の取引であることにご注意ください。
+Firestorm Viewer を通じて行われる通貨の購入は、お客様（ユーザ）と通貨の提供者または販売者との間の取引であることにご注意ください。
 Firestorm Viewer、Phoenix Firestorm Viewer Project Inc.、またはそのチームは、そのような取引から直接的または間接的に生じる費用または損害について一切責任を負いません。
 これらの利用規約に同意しない場合は、このビューアを使用して金融取引を行うことはできません。
 		<usetemplate ignoretext="リージョンが新しい通貨ヘルパーを設定するとき" yestext="ＯＫ" name="okignore"/>
 	</notification>
 	<notification name="EnableHiDPI">
-		HiDPIサポートを有効にすると悪影響が生じ、パフォーマンスが低下する可能性があります。
+		ＨｉＤＰＩサポートを有効にすると悪影響が生じ、パフォーマンスが低下する可能性があります。
 	</notification>
 	<notification name="FailedToFindSettings">
 		[NAME]の設定をデータベースから読み込むことができませんでした。
@@ -5919,7 +5919,7 @@ https://wiki.firestormviewer.org/fs_media#one_or_more_viewer_processes_are_curre
 		Primfeed認証が成功しました。Primfeedに画像を投稿できるようになりました。
 	</notification>
 	<notification name="PrimfeedValidateFailed">
-		Primfeedユーザーの検証に失敗しました。Primfeedはこのアカウントを認識しなかったか、ログインに失敗しました。
+		Primfeedユーザの検証に失敗しました。Primfeedはこのアカウントを認識しなかったか、ログインに失敗しました。
 	</notification>
 	<notification name="PrimfeedAlreadyAuthorized">
 		あなたはすでにPrimfeedにリンクされています。リセットボタンを押すことで、最初からやり直すことができます。
@@ -6119,16 +6119,16 @@ https://wiki.firestormviewer.org/fs_media#one_or_more_viewer_processes_are_curre
 カメラリンクを作成できません。カメラがリージョン内にありません。
 	</notification>
 	<notification name="FSCameraLinkRlvCamera">
-カメラリンクを開けません。RLVaによってカメラが制限されています。
+カメラリンクを開けません。ＲＬＶａによってカメラが制限されています。
 	</notification>
 	<notification name="FSCameraLinkRlvDistance">
-カメラリンクを開けません。視界がRLVaで許可された距離よりも遠くにあります。
+カメラリンクを開けません。視界がＲＬＶａで許可された距離よりも遠くにあります。
 	</notification>
 	<notification name="FSCameraLinkRlvTeleport">
-カメラリンクを開けません。RLVaによってテレポートが制限されています。
+カメラリンクを開けません。ＲＬＶａによってテレポートが制限されています。
 	</notification>
 	<notification name="FSCameraLinkRlvLocation">
-カメラリンクを作成できません。RLVaによってリージョン名が非表示になっています。
+カメラリンクを作成できません。ＲＬＶａによってリージョン名が非表示になっています。
 	</notification>
 	<notification name="FSCameraLinkGaveUp">
 １分以内にリージョンに到着しなかったため、&lt;nolink&gt;[REGION]&lt;/nolink&gt;のカメラの視界の表示を取りやめました。
@@ -6149,7 +6149,7 @@ https://wiki.firestormviewer.org/fs_media#one_or_more_viewer_processes_are_curre
 カメラツアーの再生中はインターフェイスが非表示になります。Escキーを押すとツアーが停止し、ＵＩが再び表示されます。
 	</notification>
 	<notification name="FSCameraTourNoneInReach">
-ここからはこのツアーを再生できません。各地点に行くにはテレポートが必要か、RLVaで許可されたカメラの距離を超えています。ツアーの開始地点に近づいてください。
+ここからはこのツアーを再生できません。各地点に行くにはテレポートが必要か、ＲＬＶａで許可されたカメラの距離を超えています。ツアーの開始地点に近づいてください。
 	</notification>
 	<notification name="FSCameraTourCopied">
 カメラツアー「[NAME]」をクリップボードにコピーしました。（地点数：[COUNT]）

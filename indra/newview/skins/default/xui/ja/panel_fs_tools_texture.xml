@@ -22,7 +22,7 @@
 				<texture_picker label="法線" tool_tip="クリックで法線（ノーマル）マップを選択します。" name="normal_map_picker"/>
 				<texture_picker label="放射" tool_tip="クリックで放射（エミッシブ）マップを選択します。" name="emissive_map_picker"/>
 				<color_swatch label="色彩" tool_tip="クリックで放射光の色を選択します。" name="emissive_color_tint_picker"/>
-				<texture_picker label="（Ｏ）ＲＭ" tool_tip="クリックしてメタリック粗さマップを選択します。オプションのオクルージョンチャンネルが含まれる場合があります。" name="metallic_map_picker"/>
+				<texture_picker label="（Ｏ）ＲＭ" tool_tip="クリックしてメタリック／粗さマップを選択します。オプションのオクルージョンチャンネルが含まれる場合があります。" name="metallic_map_picker"/>
 			</panel>
 			<!-- panel_material_maps -->
 			<panel name="panel_material_parameters">

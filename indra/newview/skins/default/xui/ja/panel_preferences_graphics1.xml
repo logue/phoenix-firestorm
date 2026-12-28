@@ -159,7 +159,7 @@
 			<text name="advanced_settings">
 				高度な設定（要再起動）：
 			</text>
-			<check_box label="ＶＲＡＭ検出をオーバーライドする" tool_tip="ユーザーがＶＲＡＭ検出をオーバーライドできるようにします。（細心の注意を払って使用してください）" name="FSOverrideVRAMDetection"/>
+			<check_box label="ＶＲＡＭ検出をオーバーライドする" tool_tip="ユーザがＶＲＡＭ検出をオーバーライドできるようにします。（細心の注意を払って使用してください）" name="FSOverrideVRAMDetection"/>
 			<slider label="ＧＰＵ専用ＶＲＡＭの上書き（㎇）：" tool_tip="重要：細心の注意を払って使用してください。
 ＧＰＵで検出されたＶＲＡＭを上書きします。
 これには、システムＲＡＭの一部である「共有」ＶＲＡＭを含めないでください。
@@ -178,8 +178,8 @@
 				ワールドの更新：
 			</text>
 			<!-- world pauser -->
-			<check_box label="インワールドの描画更新を停止（全ての動きが停止します）" tool_tip="サーバーから送られて来る更新情報を全て停止します。結果、インワールドの動作が全て停止します。但し、チャット、IM、ボイスへの影響はありません。" name="WorldPause"/>
-			<check_box label="フレームレート制限" tool_tip="フレームレートをユーザー定義の値に制限します。ＣＰＵ／ＧＰＵの電力消費と発熱を削減できます。" name="FSLimitFramerate"/>
+			<check_box label="インワールドの描画更新を停止（全ての動きが停止します）" tool_tip="サーバーから送られて来る更新情報を全て停止します。結果、インワールドの動作が全て停止します。但し、チャット、ＩＭ、ボイスへの影響はありません。" name="WorldPause"/>
+			<check_box label="フレームレート制限" tool_tip="フレームレートをユーザ定義の値に制限します。ＣＰＵ／ＧＰＵの電力消費と発熱を削減できます。" name="FSLimitFramerate"/>
 			<slider label="ＦＰＳ：" name="MaxFPS"/>
 			<text name="Texture Rendering">
 				テクスチャのレンダリング：

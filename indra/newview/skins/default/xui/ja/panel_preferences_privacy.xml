@@ -41,7 +41,7 @@
 			<text name="logging_label">
 				保存：
 			</text>
-			<combo_box tool_tip="ログ（会話ログ）：自分または他のユーザーが開始したチャット会話のリストです。会話履歴：画面に表示された実際のテキストです。" name="conversation_log_combo">
+			<combo_box tool_tip="ログ（会話ログ）：自分または他のユーザが開始したチャット会話のリストです。会話履歴：画面に表示された実際のテキストです。" name="conversation_log_combo">
 				<item label="ログと会話履歴" name="log_and_transcripts"/>
 				<item label="ログのみ" name="log_only"/>
 				<item label="ログや会話履歴なし" name="no_log_or_transcript"/>
@@ -58,7 +58,7 @@
 			-->
 			<check_box label="会話テキストの保存には古い形式のファイル名を使用" tool_tip="ここにチェックを入れると会話テキストの古い形式のユーザ名でファイルが作成され、入れない場合は新しいユーザ名の形式でファイルが作成されます。" name="UseLegacyIMLogNames"/>
 			<check_box label="会話ログのファイル名に日付スタンプを付加する" tool_tip="チャットとＩＭのログに日付スタンプを付けます。チャットの場合は、「chat-YYYY-MM-DD」、ＩＭの場合は「ＩＭのファイル名-YYYY-MM」の形式になります。" name="LogFileNamewithDate"/>
-			<check_box label="内蔵のログビューアを使用する" tool_tip="会話ログを見るのに内蔵のログビューアを使用します。チェックを入れていない場合は、ログを見るのにご使用のOSで設定されているテキストエディタが起動して見ることになります。" name="FSUseBuiltInHistory"/>
+			<check_box label="内蔵のログビューアを使用する" tool_tip="会話ログを見るのに内蔵のログビューアを使用します。チェックを入れていない場合は、ログを見るのにご使用のＯＳで設定されているテキストエディタが起動して見ることになります。" name="FSUseBuiltInHistory"/>
 		</panel>
 		<!--LookAt-->
 		<panel label="視線" name="tab-lookat">
@@ -92,7 +92,7 @@
 				注意：自動応答メッセージを有効にするには、「コミュニケーション」メニューの「ログイン状態」で適切なログイン状態を選択して下さい。
 			</text>
 			<text name="text_box3">
-				取り込みモード時の自動応答メッセージ：
+				取り込み中モード時の自動応答メッセージ：
 			</text>
 			<text_editor name="do_not_disturb_response">
 				変更するにはログインしてください。
@@ -141,7 +141,7 @@
 			<text name="autoresponse_variables_label">
 				すべての自動応答で使用できる変数：
  • #n：相手の名前
- • #tl、#tu、#ts：ローカル時間、UTC、SLT
+ • #tl、#tu、#ts：ローカル時間、ＵＴＣ、ＳＬＴ
  • #p：現在地
  • #i：離席時間（分）
 			</text>

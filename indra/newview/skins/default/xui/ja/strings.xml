@@ -5,7 +5,7 @@
 	</string>
 	<string name="VIEWER_GENERATION">ビューア [VERSION]</string>
 	<string name="StartupLoading">
-		[APP_NAME]をインストールしています…
+		[APP_NAME]を読み込んでいます…
 	</string>
 	<string name="StartupClearingCache">
 		キャッシュを消去しています…
@@ -33,7 +33,7 @@ Second Life Viewer との互換性: [VIEWER_VERSION_LL]
 	<string name="AboutPosition">
 		あなたは、現在[REGION]の[POSITION_LOCAL_0,number,1]，[POSITION_LOCAL_1,number,1]，[POSITION_LOCAL_2,number,1]にいます。
 位置は、&lt;nolink&gt;[HOSTNAME]&lt;/nolink&gt;です。
-SLURL：&lt;nolink&gt;[SLURL]&lt;/nolink&gt;
+ＳＬＵＲＬ：&lt;nolink&gt;[SLURL]&lt;/nolink&gt;
 （グローバル座標は、[POSITION_0,number,1]，[POSITION_1,number,1]，[POSITION_2,number,1]です。）
 [SERVER_VERSION]
 [SERVER_RELEASE_NOTES_URL]
@@ -44,10 +44,10 @@ SLURL：&lt;nolink&gt;[SLURL]&lt;/nolink&gt;
 [SERVER_RELEASE_NOTES_URL]
 	</string>
 	<string name="AboutSystem">
-		CPU：[CPU]
+		ＣＰＵ：[CPU]
 メモリ：[MEMORY_MB] MB（使用中：[USED_RAM] MB）
 並列数：[CONCURRENCY]
-OSのバージョン：[OS_VERSION]
+ＯＳのバージョン：[OS_VERSION]
 グラフィックカードのメーカー：[GRAPHICS_CARD_VENDOR]
 グラフィックカード：[GRAPHICS_CARD]
 グラフィックカードのメモリ：[GRAPHICS_CARD_MEMORY] MB
@@ -81,7 +81,7 @@ OSのバージョン：[OS_VERSION]
 	<string name="AboutLibs">
 		RestrainedLove API：[RLV_VERSION]
 libcurlのバージョン：[LIBCURL_VERSION]
-J2Cデコーダーのバージョン：[J2C_VERSION]
+Ｊ２Ｃデコーダーのバージョン：[J2C_VERSION]
 オーディオドライバのバージョン：[AUDIO_DRIVER_VERSION]
 [LIBCEF_VERSION]
 LibVLCのバージョン：[LIBVLC_VERSION]
@@ -188,7 +188,7 @@ LibVLCのバージョン：[LIBVLC_VERSION]
 		グリッドが返した証明書は、有効期限が過ぎていると考えられます。お使いのシステムクロックを確認するか、グリッドの管理者にお問い合わせください。
 	</string>
 	<string name="CertKeyUsage">
-		SSL証明書のエラーが発生しました。グリッド管理者にご連絡ください。
+		ＳＳＬ証明書のエラーが発生しました。グリッド管理者にご連絡ください。
 	</string>
 	<string name="CertBasicConstraints">
 		サーバーの証明書チェーンに証明書が多すぎます。グリッド管理者にご連絡ください。
@@ -238,7 +238,7 @@ https://secondlife.com/viewer-access-faq
 	<string name="LoginFailedAuthenticationFailed">
 		申し訳ありませんが、ログインできませんでした。
 以下の情報が正しく入力されたことを確認してください：
-・ユーザー名（bobsmith12またはsteller.sunshineなど）
+・ユーザ名（bobsmith12またはsteller.sunshineなど）
 ・パスワード
 ・２段階認証（使用している場合）
 また、Caps Lockが入っていないこともご確認ください。
@@ -474,7 +474,7 @@ https://secondlife.com/viewer-access-faq
 		売り出し中：L$[AMOUNT]
 	</string>
 	<string name="TooltipFlagGroupBuild">
-		グループ作成
+		グループのビルド
 	</string>
 	<string name="TooltipFlagNoBuild">
 		ビルド禁止
@@ -613,7 +613,7 @@ https://secondlife.com/viewer-access-faq
 		クリックしてこのグループの説明文を閲覧します。
 	</string>
 	<string name="TooltipEventUrl">
-		クリックしてこのグループの説明文を閲覧します。
+		クリックしてこのイベントの説明文を閲覧します。
 	</string>
 	<string name="TooltipClassifiedUrl">
 		クリックしてこのクラシファイド広告を見ます。
@@ -639,7 +639,7 @@ https://secondlife.com/viewer-access-faq
 	<string name="TooltipEmail">
 		クリックしてＥメールを作成します。
 	</string>
-	<!-- text for SLＵＲＬlabels -->
+	<!-- text for SLURL labels -->
 	<string name="SLurlLabelTeleport">
 		テレポート
 	</string>
@@ -897,7 +897,7 @@ https://secondlife.com/viewer-access-faq
 	</string>
 	<!-- llvoavatar. Displayed in the avatar chat bubble -->
 	<string name="AvatarEditingAppearance">
-		（容姿を編集中）
+		（外観を編集中）
 	</string>
 	<string name="AvatarAway">
 		一時退席中
@@ -1335,22 +1335,22 @@ https://secondlife.com/viewer-access-faq
 		ビットマップ画像
 	</string>
 	<string name="png_image_files">
-		PNG画像
+		ＰＮＧ画像
 	</string>
 	<string name="save_texture_image_files">
-		TargaまたはPNG画像
+		TargaまたはＰＮＧ画像
 	</string>
 	<string name="avi_movie_file">
-		AVIムービーファイル
+		ＡＶＩムービーファイル
 	</string>
 	<string name="xaf_animation_file">
 		XAFアニメーションファイル
 	</string>
 	<string name="xml_file">
-		XMLファイル
+		ＸＭＬファイル
 	</string>
 	<string name="raw_file">
-		RAWファイル
+		ＲＡＷファイル
 	</string>
 	<string name="compressed_image_files">
 		圧縮画像
@@ -1685,7 +1685,7 @@ https://secondlife.com/viewer-access-faq
 		カスタム
 	</string>
 	<string name="PlacesNoMatchingItems">
-		お探しのものは見つかりましたか？[secondlife:///app/search/places/[SEARCH_TERM] 検索]をお試しください。
+		場所をランドマークに追加するには、場所の名前の右にある星をクリックしてください。
 	</string>
 	<string name="FavoritesNoMatchingItems">
 		ここにランドマークをドラッグしてお気に入りに追加します。
@@ -1837,7 +1837,7 @@ https://support.secondlife.com よりSecond Lifeのサポートまでお問い�
 		このアイテムをマーケットプレイスで販売することはできません。
 	</string>
 	<string name="MarketplaceNoID">
-		Mkt ID なし
+		Mkt ＩＤ なし
 	</string>
 	<string name="MarketplaceLive">
 		出品リスト掲載済み
@@ -2926,7 +2926,7 @@ https://support.secondlife.com よりSecond Lifeのサポートまでお問い�
 		を所有する
 	</string>
 	<string name="InvOfferOwnedByUnknownUser">
-		不明なユーザーの所有する
+		不明なユーザの所有する
 	</string>
 	<string name="InvOfferGaveYou">
 		から以下のアイテムが渡されました：
@@ -4873,10 +4873,10 @@ www.secondlife.com から最新バージョンをダウンロードしてくだ�
 		オフライン
 	</string>
 	<string name="not_online_msg">
-		ユーザーがオンラインでありません－メッセージは保存され、後で配信されます。
+		ユーザがオンラインでありません－メッセージは保存され、後で配信されます。
 	</string>
 	<string name="not_online_inventory">
-		ユーザーがオンラインでありません－インベントリに保存されました。
+		ユーザがオンラインでありません－インベントリに保存されました。
 	</string>
 	<!-- Additional IM messages -->
 	<string name="IM_announce_incoming">[NAME]からメッセージが届いています</string>
@@ -4939,7 +4939,7 @@ www.secondlife.com から最新バージョンをダウンロードしてくだ�
 		（ＩＭセッションが存在しません）
 	</string>
 	<string name="only_user_message">
-		このセッションにいるユーザーはあなただけです。
+		このセッションにいるユーザはあなただけです。
 	</string>
 	<string name="offline_message">
 		[NAME]はオフラインです。
@@ -4982,7 +4982,7 @@ www.secondlife.com から最新バージョンをダウンロードしてくだ�
 		グループモデレータが、あなたのテキストチャットを無効化しました。
 	</string>
 	<string name="add_session_event">
-		[RECIPIENT]とのチャットセッションにユーザーを追加することができません。
+		[RECIPIENT]とのチャットセッションにユーザを追加することができません。
 	</string>
 	<!--Some times string name is getting from the body of server response.
 	For ex.: from gIMMgr::showSessionStartError in the LLViewerChatterBoxSessionStartReply::post.
@@ -5586,10 +5586,10 @@ www.secondlife.com から最新バージョンをダウンロードしてくだ�
 		右クリック
 	</string>
 	<string name="MB4">
-		進むボタン
+		戻るボタン
 	</string>
 	<string name="MB5">
-		戻るボタン
+		進むボタン
 	</string>
 	<string name="Double LMB">
 		左ダブルクリック
@@ -5635,7 +5635,7 @@ www.secondlife.com から最新バージョンをダウンロードしてくだ�
 		土地情報
 	</string>
 	<string name="Command_Appearance_Label">
-		アウトフィット
+		外観
 	</string>
 	<string name="Command_Avatar_Label">
 		アバターウェルカムパック
@@ -5770,7 +5770,7 @@ www.secondlife.com から最新バージョンをダウンロードしてくだ�
 		訪問先に関する情報を表示します。
 	</string>
 	<string name="Command_Appearance_Tooltip">
-		アバターの容姿を変更します。
+		アバターの外観を変更します。
 	</string>
 	<string name="Command_Avatar_Tooltip">
 		アバターウェルカムパックを開きます。
@@ -6080,7 +6080,7 @@ www.secondlife.com から最新バージョンをダウンロードしてくだ�
 	<string name="TeleportMaturityExceeded">
 		住人はこのリージョンを訪問できません。
 	</string>
-	<string name="UserDictionary">［ユーザー］</string>
+	<string name="UserDictionary">［ユーザ］</string>
 	<!-- RLVa -->
 	<string name="RLVaPendingRestart">
 		（再起動待ち）
@@ -6277,7 +6277,7 @@ www.secondlife.com のウェブサイトに接続できるかご確認くださ�
 	<string name="FSCmdLineCamBookmarkAdded">カメラブックマーク「[NAME]」を追加しました：[LINK]</string>
 	<string name="FSCmdLineCamBookmarkGo">カメラブックマーク「[NAME]」に移動します。</string>
 	<string name="FSCmdLineCamBookmarkNotFound">「[NAME]」に一致するカメラブックマークはありません。</string>
-	<string name="FSCmdLineCamBookmarkRlvLocation">カメラリンクを出力できません。RLVaによってリージョン名が非表示になっています。</string>
+	<string name="FSCmdLineCamBookmarkRlvLocation">カメラリンクを出力できません。ＲＬＶａによってリージョン名が非表示になっています。</string>
 	<string name="FSCmdLineCamTourNotFound">「[NAME]」に一致するカメラツアーはありません。</string>
 	<string name="FSCmdLineCamTourPlaying">カメラツアー「[NAME]」を再生しています。終了するにはEscキーを押してください。</string>
 	<string name="FSCmdLineCamTourStopped">カメラツアーを停止しました。</string>
@@ -6333,7 +6333,7 @@ www.secondlife.com のウェブサイトに接続できるかご確認くださ�
 	<string name="render_quality_ultra">ウルトラ（７／７）</string>
 	<string name="render_quality_unknown">不明、正常範囲外、RenderQualityPerformance デバッグ設定を確認してください。</string>
 
-	<string name="fsbridge_cant_create_disabled">初期設定で「LSLクライアントブリッジを有効にする」が無効になっている場合、[APP_NAME]はＬＳＬブリッジを作成できません。</string>
+	<string name="fsbridge_cant_create_disabled">初期設定で「ＬＳＬクライアントブリッジを有効にする」が無効になっている場合、[APP_NAME]はＬＳＬブリッジを作成できません。</string>
 	<string name="fsbridge_no_library">[APP_NAME]はＬＳＬブリッジを作成できませんでした。ライブラリを有効にして再度ログインしてください。</string>
 	<string name="fsbridge_already_creating">ブリッジの作成中なので、別のブリッジを開始できません。数分待ってから再試行してください。</string>
 	<string name="fsbridge_creating">ブリッジを作成しています。しばらく時間がかかる場合がありますので、お待ちください。</string>
@@ -6465,7 +6465,7 @@ Rez時間：[OBJECT_REZ_TIME]
 	</string>
 	<!-- LSL Optimizer -->
 	<string name="fs_preprocessor_optimizer_start">
-		参照されていないユーザー定義関数とグローバル変数を最適化します。
+		参照されていないユーザ定義関数とグローバル変数を最適化します。
 	</string>
 	<string name="fs_preprocessor_optimizer_regex_err">
 		有効な正規表現ではありません：「[WHAT]」；ＬＳＬ最適化はスキップされました。

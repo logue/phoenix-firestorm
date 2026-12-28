@@ -316,12 +316,12 @@
 			<text name="FSCmdLineMedia_txt">
 				メディアＵＲＬを設定（使用法：cmd URL タイプ）
 			</text>
-			<line_editor tool_tip="入力したURLのメディアに設定、メディアをプレイします。" name="FSCmdLineMedia"/>
+			<line_editor tool_tip="入力したＵＲＬのメディアに設定、メディアをプレイします。" name="FSCmdLineMedia"/>
 			<!-- 音楽 -->
 			<text name="FSCmdLineMusic_txt">
 				音楽ストリーミングＵＲＬを設定（使用法：cmd URL）
 			</text>
-			<line_editor tool_tip="入力したURLの音楽ストリーミングに設定、音楽をプレイします。" name="FSCmdLineMusic"/>
+			<line_editor tool_tip="入力したＵＲＬの音楽ストリーミングに設定、音楽をプレイします。" name="FSCmdLineMusic"/>
 			<!-- プラットフォームをRez -->
 			<text name="FSCmdLineRezPlatform_txt">
 				プラットフォームをRez（使用法：cmd 0〜64）
@@ -333,14 +333,14 @@
 			</text>
 			<!--dice-->
 			<text name="FSCmdLineRollDice_txt">
-				サイコロを振る（使用法：cmd サイコロ番号 サイコロの面数 演算子 係数）
+				サイコロを振る（使用法：cmd サイコロの数 サイコロの面数 演算子 係数）
 			</text>
 			<!--trkpos-->
 			<text name="FSCmdLineTrackPos_txt">
 				位置かアバターを追跡（使用方法：cmd posかアバター名）
 			</text>
 			<line_editor tool_tip="ワールドマップビーコンを、指定した位置（cpcampos形式）またはアバター名の一部に設定します。" name="FSCmdLineTrackPos"/>
-			<line_editor tool_tip="サイコロを振ります。cmd [サイコロの番号] [サイコロの面数] [演算子の種類（任意）] [係数（任意）] の文法で記述します。例えば、cmd 1 20, cmd 2 40, + 5 のように表記します。これらのパラメータを省略すると、cmd 1 6 が適用され、つまり、普通のサイコロを１つ振ります。" name="FSCmdLineRollDice"/>
+			<line_editor tool_tip="サイコロを振ります。cmd [サイコロの数] [サイコロの面数] [演算子の種類（任意）] [係数（任意）] の文法で記述します。例えば、cmd 1 20, cmd 2 40 + 5 のように表記します。これらのパラメータを省略すると、cmd 1 6 が適用され、つまり、普通のサイコロを１つ振ります。" name="FSCmdLineRollDice"/>
 			<!-- SIM内テレポート-->
 			<text name="FSCmdLinePos_txt">
 				同じＳＩＭ内でテレポート（使用法：cmd x y z）

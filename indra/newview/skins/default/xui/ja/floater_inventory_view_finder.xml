@@ -26,7 +26,7 @@
 		<combo_box.item label="リンクを隠す" name="hide_links"/>
 	</combo_box>
 	<check_box label="自分が作成" name="check_created_by_me"/>
-	<check_box label="他のユーザーが作成" name="check_created_by_others"/>
+	<check_box label="他のユーザが作成" name="check_created_by_others"/>
 	<check_box label="ログオフ以降" name="check_since_logoff"/>
 	<text name="- OR -">
 		－または－

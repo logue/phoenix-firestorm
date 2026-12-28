@@ -55,8 +55,8 @@
 	<string name="title_mFaceEyebrowInnerRight">右眉毛の内側</string>
 	<string name="title_mFaceEyeLidUpperLeft">左の上瞼</string>
 	<string name="title_mFaceEyecornerInnerLeft">左の目頭</string>
-	<string name="title_mFaceEyeLidLowerLeft">右の下瞼</string>
-	<string name="title_mFaceEyeLidUpperRight">左の上瞼</string>
+	<string name="title_mFaceEyeLidLowerLeft">左の下瞼</string>
+	<string name="title_mFaceEyeLidUpperRight">右の上瞼</string>
 	<string name="title_mFaceEyecornerInnerRight">右の目頭</string>
 	<string name="title_mFaceEyeLidLowerRight">右の下瞼</string>
 	<string name="title_mFaceEar1Left">左耳の上</string>
@@ -290,7 +290,7 @@
 							<slider tool_tip="トラックボールの感度を調整します。" name="trackpad_sensitivity_slider"/>
 							<check_box label="閉じたらポーズを止める" tool_tip="ポーズを止めないことは、多くの作業を行っていて、誤ってポーズを失いたくない場合に役に立ちます。" name="stop_posing_on_close_checkbox"/>
 							<check_box label="閉じるときに自動保存" tool_tip="閉じるときにポージングを停止する場合、未保存の変更が３つ以上ある対象のポーズを先に保存します。自分と各アニメッシュにつき「Autosave - 名前」のポーズが１つ作られ、毎回上書きされます。１０個を超えると古いものから削除されます。自分で保存したポーズが上書きや削除されることはありません。" name="autosave_on_close_checkbox"/>
-							<check_box label="保存時にＢＶＨを書き込む" tool_tip="ポーズを保存するときに、ＢＶＨファイルも作成します。このファイルは、「ビルド」＞「アップロード」＞「アニメーション」からアップロードして、自分自身または他のユーザーにインワールドのポーズを与えることができます。ＢＶＨにはオリジナルの作業が必要なので、ジョイントの「ベース」をゼロにリセットする必要があります。" name="also_save_bvh_checkbox"/>
+							<check_box label="保存時にＢＶＨを書き込む" tool_tip="ポーズを保存するときに、ＢＶＨファイルも作成します。このファイルは、「ビルド」＞「アップロード」＞「アニメーション」からアップロードして、自分自身または他のユーザにインワールドのポーズを与えることができます。ＢＶＨにはオリジナルの作業が必要なので、ジョイントの「ベース」をゼロにリセットする必要があります。" name="also_save_bvh_checkbox"/>
 							<check_box label="上書きを確認" tool_tip="ポーズを保存するときに、ファイルがすでに存在する場合は、上書きすることを確認するために、もう一度保存ボタンをクリックする必要があります。" name="confirm_overwrite_on_save_checkbox"/>
 							<check_box label="自然な配置を使用する" tool_tip="デフォルトでは、スケルトンの関節の回転は不自然です。これにより、ポーズが複雑になります。チェックすると、関節がより自然に回転します。" name="natural_direction_checkbox"/>
 							<check_box label="ジョイント部にマーカーを表示" tool_tip="視覚的なポージングにジョイント部の選択を支援するための小さなインジケーターを表示します。" name="show_joint_markers_checkbox"/>
@@ -368,8 +368,8 @@
 					<button label="Ａ" tool_tip="アバターを基準に回転変更を行います。" name="poser_avatar_frame_toggle"/>
 					<button label="Ｓ" tool_tip="スクリーンを基準に回転変更を行います。" name="poser_screen_frame_toggle"/>
 					<!-- leftとleft_padは削除しないこと -->
-					<button label="左→右にコピー" tool_tip="ダブルクリックすると、左側から右側に変更がコピーされます。" name="button_symmetrize_left_to_right" width="80"/>
-					<button label="右→左にコピー" tool_tip="ダブルクリックすると、右側から左側に変更がコピーされます。" name="button_symmetrize_right_to_left" left_pad="13" width="80"/>
+					<button label="左→右にコピー" tool_tip="クリックすると、左側から右側に変更がコピーされます。" name="button_symmetrize_left_to_right" width="80"/>
+					<button label="右→左にコピー" tool_tip="クリックすると、右側から左側に変更がコピーされます。" name="button_symmetrize_right_to_left" left_pad="13" width="80"/>
 				</panel>
 			</panel>
 			<panel name="poses_loadSave">

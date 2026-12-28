@@ -101,7 +101,7 @@
 				（要再起動）
 			</text>
 			<check_box label="会話ウィンドウとクラシックな通知リストを自動リサイズ" tool_tip="ここにチェックを入れると、会話ウィンドウやクラシックな通知リストに項目が追加になったり削除されたりするのに合わせてサイズを自動調整します。" name="FSLegacyNotificationWellAutoResize"/>
-			<check_box label="Linuxで既に使用されているショートカットを再配置（Linuxのみ、再起動が必要）" tool_tip="ここにチェックを入れるとLinux OSで既に使用されているショートカット（Ctrl-Alt-Fxなど）を再配置します。" name="FSRemapLinuxShortcuts"/>
+			<check_box label="Linuxで既に使用されているショートカットを再配置（Linuxのみ、再起動が必要）" tool_tip="ここにチェックを入れるとLinux ＯＳで既に使用されているショートカット（Ctrl-Alt-Fxなど）を再配置します。" name="FSRemapLinuxShortcuts"/>
 			<check_box label="統計ウィンドウにフォーカスが移動しないようにする" tool_tip="ここにチェックを入れると他のウィンドウを閉じた時に、統計ウィンドウにフォーカスが遷移しないようにすることができます（但し、アイテムの表示レイアウトを変更したような場合はチェックを入れてもフォーカスが移ります）。" name="FSStatisticsNoFocus"/>
 			<check_box label="ツールチップにインベントリアイテムのサムネイルを表示する" tool_tip="有効にすると、サムネイルを含むインベントリアイテムにマウスを移動すると、ツールチップにサムネイルが表示されます。" name="FSShowInventoryThumbnailTooltips"/>
 			<slider label="サムネイルツールチップが表示されるまでの時間：" tool_tip="インベントリアイテムのサムネイルのツールチップが表示されるまでの時間を設定します。" name="FSInventoryThumbnailTooltipsDelay"/>
@@ -109,7 +109,7 @@
 				秒
 			</text>
 			<slider label="ＩＭタブの点滅回数：" name="ButtonsFlashCount"/>
-			<slider label="ＩＭタブの点滅周期：" tool_tip="ＩＭタブが１回点滅した時間を秒で設定します。ＩＭ通知に使用します。" name="ButtonFlashRate"/>
+			<slider label="ＩＭタブの点滅周期：" tool_tip="ＩＭタブが１回点滅するのにかかる時間を秒で設定します。ＩＭ通知に使用します。" name="ButtonFlashRate"/>
 			<text name="ButtonFlashRateText">
 				秒
 			</text>

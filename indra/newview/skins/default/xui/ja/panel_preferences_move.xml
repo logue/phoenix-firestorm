@@ -17,7 +17,7 @@
 				アバターを自動的にポーズさせる（１つ以上選択）：
 			</text>
 			<check_box label="ビルド／編集" tool_tip="編集モードの開始時と終了時に自動カメラ配置を使用します。" name="edit_camera_movement"/>
-			<check_box label="容姿" tool_tip="編編集モード中に自動カメラ配置を使用します。" name="appearance_camera_movement"/>
+			<check_box label="外観" tool_tip="編集モード中に自動カメラ配置を使用します。" name="appearance_camera_movement"/>
 			<check_box label="視覚的ヒントを表示" tool_tip="変更中のアバターの部位を示す視覚的なヒントを有効または無効にします。" name="FSAppearanceShowHints"/>
 			<check_box label="アバターをクリックしたときにカメラの位置を維持する" tool_tip="通常、アバターをクリックするとカメラの位置がリセットされます。このオプションにより、この動作を抑止します。" name="clickonavatarkeepscamera"/>
 			<check_box label="テレポート後にカメラの位置をリセットする（リージョン内）" tool_tip="通常、テレポートするとカメラの位置がリセットされます。このオプションはこの動作を抑止します。" name="FSResetCameraOnTP"/>
@@ -110,7 +110,7 @@
 			<check_box label="テレポート画面を使わない" tool_tip="テレポートしている間表示される黒いテレポート画面を表示しないようにします。" name="tp_screen_toggle"/>
 			<check_box label="テレポート後にワールドマップを閉じない" tool_tip="テレポートした時にワールドマップが自動的に閉じる機能をオフにします。" name="FSDoNotHideMapOnTeleport"/>
 			<check_box label="テレポート後も「フレンドのみ表示」機能を維持する" tool_tip="「フレンドのみ表示」機能が自動的にキャンセルされないようにします。（デフォルトはオフ）" name="FSRenderFriendsOnlyPersistsTP"/>
-			<check_box label="テレポート後に元のリージョンのSLURLを報告" name="FSShowBackSLURL"/>
+			<check_box label="テレポート後に元のリージョンのＳＬＵＲＬを報告" name="FSShowBackSLURL"/>
 		</panel>
 		<!-- Map & Minimap -->
 		<panel label="ワールドマップとミニマップ" name="tab-maps">

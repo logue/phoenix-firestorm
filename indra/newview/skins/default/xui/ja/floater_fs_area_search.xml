@@ -21,7 +21,7 @@
 				<fs_scroll_list.columns label="最終所有者" tool_tip="オブジェクトを最後に所有していた人です。" name="last_owner"/>
 			</fs_scroll_list>
 			<button label="更新" name="Refresh"/>
-			<button label="エクスポート" tool_tip="一覧にあるすべての結果をCSVファイルに保存します。" name="export_csv"/>
+			<button label="エクスポート" tool_tip="一覧にあるすべての結果をＣＳＶファイルに保存します。" name="export_csv"/>
 			<text name="counter">
 				表示済｜取得中｜合計
 			</text>
